@@ -24,14 +24,20 @@ Target uji (prompt sama `Explain photosynthesis in one paragraph.`, ctx 2048, cp
 Status:
 - [x] Repo public https://github.com/mufidhadi/llama-bench
 - [x] Shared dir di kedua HP
-- [x] 4 file model (955 MB) di Moto ZP22223JL3 (terverifikasi `ls`); push ke Sony BH905CNG9A berjalan
+- [x] 4 file model (955 MB) di Moto ZP22223JL3 (terverifikasi `ls`); push ke Sony BH905CNG9A gagal (koneksi adb Sony flaky, lihat bawah)
 - [x] APK kmp-bench 18M built + terinstall di Moto (`Success`, `package:com.llamabench.kmp`), launch OK via `am start` (logcat tanpa fatal)
-- [ ] APK kmp-bench di Sony (adb sibuk push model; retry setelah push selesai)
-- [x] Bench JSON kmp LFM Moto (`docs/results/bench-kmp-moto-g45-lfm2.5-vl-450m-q4_0.json`, TG 31.95)
-- [ ] Bench JSON kmp Qwen Moto (unduh 537 MB di HP berjalan)
-- [ ] Bench JSON kmp di Sony (tunggu push model selesai)
+- [ ] APK kmp-bench di Sony (butuh koneksi adb Sony stabil dulu)
+- [x] Bench JSON kmp LFM Moto shared:true (`docs/results/...lfm2.5-vl-450m-q4_0.json`, TG 31.41)
+- [x] Bench JSON kmp Qwen Moto shared:true (`docs/results/...qwen3.5-0.8b-q4_0.json`, TG 13.41)
+- [ ] Bench JSON kmp di Sony (model belum kepush)
 - [ ] APK kotlin-bench (tunggu bootstrap NDK llama.kt)
-- [ ] APK rn-bench (tunggu yarn install + gradle)
+- [x] APK rn-bench (scaffold + autobench deeplink; build gradle berjalan)
+
+Blokir Sony BH905CNG9A: tercantum di `adb devices` tapi tiap `adb shell`
+timeout (exit 124); `adb reconnect` sempat memulihkan 1x (`echo hi` OK) lalu
+hang lagi; proses `adb push` 537 MB macet 50 mnt (0:00.03 CPU). Dugaan kabel/
+port USB atau adbd HP tua. Perlu pemilik HP: cek kabel/port lain, unlock
+layar, cabut-colok, `Revoke USB debugging authorizations` lalu accept ulang.
 
 Catatan scoped storage (temuan): di Android 15 targetSdk 35, path shared
 `/sdcard/Download/llama-bench-models` tidak bisa dibuka native (`MediaProvider
