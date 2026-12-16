@@ -1,0 +1,26 @@
+# Android
+*.apk
+*.aab
+local.properties
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Node / RN
+node_modules/
+yarn-error.log
+.metro-health-check*
+
+# Kotlin / Java
+*.class
+*.jar
+out/
+
+# Models (jangan commit biner besar)
+*.gguf
+*.bin
+
+# OS
+.DS_Store
