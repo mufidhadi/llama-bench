@@ -1,0 +1,32 @@
+# Hasil benchmark (berjalan)
+
+Perangkat:
+- D1 `ZP22223JL3` — moto g45 5G, Android 15, SM6375, 8 core, 7.3 GB, Adreno 619, OpenCL support
+- D2 `BH905CNG9A` — 701SO Sony, Android 9, msm8998, arm64-v8a
+
+Baseline PocketPal (D1, CPU `n_gpu_layers 0`, ctx 2048/batch 512, dari screenshot):
+| Model | PP (t/s) | TG (t/s) | Total | Peak mem |
+|---|---|---|---|---|
+| SmolVLM2-500M Q8_0 | 118.14 | 19.69 | 32s | 950 MB |
+| MiniCPM5-1B Q4_K_M | 64.37 | 12.52 | 55s | 838 MB |
+| LFM2.5-VL 450M | 188.30 | 39.36 | 18s | 838 MB |
+| Qwen3.5 0.8B | 67.98 | 13.82 | 50s | ~2 GB |
+| Gemma 3 1B | 35.50 | 10.59 | 1m20s | 19.7% |
+
+Target uji (prompt sama `Explain photosynthesis in one paragraph.`, ctx 2048, cpu):
+| Perangkat | Model | RN llama.rn PP/TG | KMP kmp-ai PP/TG | Kotlin llama.kt PP/TG |
+|---|---|---|---|---|
+| D1 moto g45 | Qwen3.5 0.8B Q4_0 | TODO apk | TODO build | TODO bootstrap+build |
+| D1 moto g45 | LFM2.5-VL 450M Q4_0 | TODO | TODO | TODO |
+| D2 Sony 701SO | Qwen3.5 0.8B Q4_0 | TODO | TODO (minSdk 26 ok) | BLOCKED minSdk 29 vs API 28 (bukti install akan dilampirkan) |
+| D2 Sony 701SO | LFM2.5-VL 450M Q4_0 | TODO | TODO | BLOCKED (sama) |
+
+Status:
+- [x] Repo public https://github.com/mufidhadi/llama-bench
+- [x] Shared dir di kedua HP
+- [ ] Model GGUF di HP (unduh berjalan)
+- [ ] APK kmp-bench (build berjalan)
+- [ ] APK kotlin-bench (tunggu bootstrap NDK)
+- [ ] APK rn-bench (tunggu yarn install)
+- [ ] `adb install` + `adb shell ls` bukti sharing
+- [ ] Tabel final terisi
