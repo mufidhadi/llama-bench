@@ -24,9 +24,9 @@ Target uji (prompt sama `Explain photosynthesis in one paragraph.`, ctx 2048, cp
 Status:
 - [x] Repo public https://github.com/mufidhadi/llama-bench
 - [x] Shared dir di kedua HP
-- [ ] Model GGUF di HP (unduh berjalan)
-- [ ] APK kmp-bench (build berjalan)
-- [ ] APK kotlin-bench (tunggu bootstrap NDK)
-- [ ] APK rn-bench (tunggu yarn install)
-- [ ] `adb install` + `adb shell ls` bukti sharing
-- [ ] Tabel final terisi
+- [x] 4 file model (955 MB) di Moto ZP22223JL3 (terverifikasi `ls`); push ke Sony BH905CNG9A berjalan
+- [x] APK kmp-bench 18M built + terinstall di Moto (`Success`, `package:com.llamabench.kmp`), launch OK via `am start` (logcat tanpa fatal)
+- [ ] APK kmp-bench di Sony (adb sibuk push model; retry setelah push selesai)
+- [ ] Bench JSON kmp (butuh otomasi tap / auto-bench intent — berikutnya)
+- [ ] APK kotlin-bench (tunggu bootstrap NDK llama.kt)
+- [ ] APK rn-bench (tunggu yarn install + gradle)
