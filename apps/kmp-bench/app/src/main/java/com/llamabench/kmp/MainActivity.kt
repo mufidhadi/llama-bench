@@ -174,7 +174,7 @@ fun BenchApp() {
       try {
         status = "benchmarking…"
         val prompt = BenchStore.PROMPT
-        val promptTokens = eng.countTokens(prompt).size
+        val promptTokens = eng.countTokens(prompt)
         val t0 = System.nanoTime()
         var genTokens = 0
         // first token marks end of prefill
