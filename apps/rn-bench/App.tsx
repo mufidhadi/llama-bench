@@ -1,5 +1,5 @@
-import React, {useState} from 'react';
-import {Button, SafeAreaView, ScrollView, Text, TextInput, View} from 'react-native';
+import React, {useEffect, useRef, useState} from 'react';
+import {Button, Linking, SafeAreaView, ScrollView, Text, TextInput, View} from 'react-native';
 import {initLlama, LlamaContext} from 'llama.rn';
 
 const SHARED_DIR = '/sdcard/Download/llama-bench-models';
@@ -30,25 +30,66 @@ export default function App() {
   const [ctx, setCtx] = useState<LlamaContext | null>(null);
 
   const model = MODELS.find(m => m.id === modelId)!;
+  const ctxRef = useRef<LlamaContext | null>(null);
+  const autoDone = useRef(false);
+
+  async function loadById(id: string) {
+    const m = MODELS.find(x => x.id === id)!;
+    setStatus('loading…');
+    const context = await initLlama({
+      model: `${SHARED_DIR}/${m.file}`,
+      n_ctx: 2048,
+      n_batch: 512,
+      n_ubatch: 512,
+      n_threads: 4,
+      n_gpu_layers: 0,
+      use_mmap: true,
+    });
+    ctxRef.current = context;
+    setCtx(context);
+    setStatus(`ready: ${id} (cpu, ctx 2048)`);
+    return context;
+  }
 
   async function load() {
     try {
-      setStatus('loading…');
-      const context = await initLlama({
-        model: `${SHARED_DIR}/${model.file}`,
-        n_ctx: 2048,
-        n_batch: 512,
-        n_ubatch: 512,
-        n_threads: 4,
-        n_gpu_layers: 0,
-        use_mmap: true,
-      });
-      setCtx(context);
-      setStatus(`ready: ${modelId} (cpu, ctx 2048)`);
+      await loadById(modelId);
     } catch (e: any) {
       setStatus(`load failed: ${e?.message}`);
     }
   }
+
+  // Headless autobench via: am start -d "llamabench://bench?model=<id>"
+  useEffect(() => {
+    (async () => {
+      const url = await Linking.getInitialURL();
+      if (!url || !url.startsWith('llamabench://bench') || autoDone.current) return;
+      autoDone.current = true;
+      const id = new URL(url).searchParams.get('model') ?? MODELS[0].id;
+      setModelId(id);
+      try {
+        setStatus(`autobench loading ${id}…`);
+        const context = await loadById(id);
+        setStatus('benchmarking…');
+        const res = await context.completion({prompt: PROMPT, n_predict: 128, temperature: 0});
+        const out = {
+          app: 'rn-bench', model: id,
+          promptTokens: res.timings?.prompt_n ?? 0,
+          genTokens: res.timings?.predicted_n ?? 0,
+          promptMs: res.timings?.prompt_ms ?? 0,
+          predictedMs: res.timings?.predicted_ms ?? 0,
+          pp: res.timings?.prompt_per_second ?? 0,
+          tg: res.timings?.predicted_per_second ?? 0,
+          backend: 'cpu', ctx: 2048, shared: true,
+          modelPath: `${SHARED_DIR}/${MODELS.find(x => x.id === id)!.file}`,
+        };
+        console.log('LlamaBench ' + JSON.stringify(out));
+        setStatus(`bench done PP=${Number(out.pp).toFixed(1)} TG=${Number(out.tg).toFixed(1)}`);
+      } catch (e: any) {
+        setStatus(`autobench failed: ${e?.message}`);
+      }
+    })();
+  }, []);
 
   async function send() {
     if (!ctx || !input.trim()) return;
