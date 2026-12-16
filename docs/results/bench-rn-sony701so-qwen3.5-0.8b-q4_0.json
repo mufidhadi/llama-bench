@@ -1,0 +1,1 @@
+12-16 11:40:06.759  8543  8576 I ReactNativeJS: LlamaBench {"app":"rn-bench","model":"qwen3.5-0.8b-q4_0","promptTokens":8,"genTokens":127,"promptMs":366.803,"predictedMs":15409.312999999998,"pp":21.81007243670308,"tg":8.241769117156618,"backend":"cpu","ctx":2048,"shared":true,"modelPath":"/sdcard/Download/llama-bench-models/qwen3.5-0.8b-q4_0.gguf"}

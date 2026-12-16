@@ -18,7 +18,7 @@ Target uji (prompt sama `Explain photosynthesis in one paragraph.`, ctx 2048, cp
 |---|---|---|---|---|
 | D1 moto g45 | Qwen3.5 0.8B Q4_0 | TODO apk | **PP 0.89 / TG 13.41** (`docs/results/bench-kmp-moto-g45-qwen3.5-0.8b-q4_0.json`, ctx 2048 cpu, shared:true; PP termasuk mmap page-in 537 MB) | TODO bootstrap+build |
 | D1 moto g45 | LFM2.5-VL 450M Q4_0 | TODO | **PP 41.92 / TG 31.41** (`docs/results/bench-kmp-moto-g45-lfm2.5-vl-450m-q4_0.json`, ctx 2048 cpu, shared:true) | TODO |
-| D2 Sony 701SO | Qwen3.5 0.8B Q4_0 | berjalan di HP (shared:true) | **PP 9.25 / TG 4.71** (`docs/results/bench-kmp-sony701so-qwen3.5-0.8b-q4_0.json`, SD835, fallback-private) | BLOCKED minSdk 29 vs API 28 (install akan dibuktikan) |
+| D2 Sony 701SO | Qwen3.5 0.8B Q4_0 | **PP 21.81 / TG 8.24** (`docs/results/bench-rn-sony701so-qwen3.5-0.8b-q4_0.json`, SD835, shared:true, gen 127 tok) | **PP 9.25 / TG 4.71** (`docs/results/bench-kmp-sony701so-qwen3.5-0.8b-q4_0.json`, SD835, fallback-private) | BLOCKED minSdk 29 vs API 28 (install akan dibuktikan) |
 | D2 Sony 701SO | LFM2.5-VL 450M Q4_0 | **PP 39.08 / TG 16.43** (`docs/results/bench-rn-sony701so-lfm2.5-vl-450m-q4_0.json`, SD835, shared:true, gen 84 tok EOS) | **PP 4.19 / TG 1.88** (`docs/results/bench-kmp-sony701so-lfm2.5-vl-450m-q4_0.json`, SD835, fallback-private) | BLOCKED (sama) |
 
 Status:
