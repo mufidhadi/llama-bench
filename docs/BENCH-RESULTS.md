@@ -16,8 +16,8 @@ Baseline PocketPal (D1, CPU `n_gpu_layers 0`, ctx 2048/batch 512, dari screensho
 Target uji (prompt sama `Explain photosynthesis in one paragraph.`, ctx 2048, cpu):
 | Perangkat | Model | RN llama.rn PP/TG | KMP kmp-ai PP/TG | Kotlin llama.kt PP/TG |
 |---|---|---|---|---|
-| D1 moto g45 | Qwen3.5 0.8B Q4_0 | TODO apk | TODO build | TODO bootstrap+build |
-| D1 moto g45 | LFM2.5-VL 450M Q4_0 | TODO | TODO | TODO |
+| D1 moto g45 | Qwen3.5 0.8B Q4_0 | TODO apk | berjalan (537 MB unduh di HP) | TODO bootstrap+build |
+| D1 moto g45 | LFM2.5-VL 450M Q4_0 | TODO | **PP 46.05 / TG 31.95** (`docs/results/bench-kmp-moto-g45-lfm2.5-vl-450m-q4_0.json`, ctx 2048 cpu, fallback-private) | TODO |
 | D2 Sony 701SO | Qwen3.5 0.8B Q4_0 | TODO | TODO (minSdk 26 ok) | BLOCKED minSdk 29 vs API 28 (bukti install akan dilampirkan) |
 | D2 Sony 701SO | LFM2.5-VL 450M Q4_0 | TODO | TODO | BLOCKED (sama) |
 
@@ -27,6 +27,15 @@ Status:
 - [x] 4 file model (955 MB) di Moto ZP22223JL3 (terverifikasi `ls`); push ke Sony BH905CNG9A berjalan
 - [x] APK kmp-bench 18M built + terinstall di Moto (`Success`, `package:com.llamabench.kmp`), launch OK via `am start` (logcat tanpa fatal)
 - [ ] APK kmp-bench di Sony (adb sibuk push model; retry setelah push selesai)
-- [ ] Bench JSON kmp (butuh otomasi tap / auto-bench intent — berikutnya)
+- [x] Bench JSON kmp LFM Moto (`docs/results/bench-kmp-moto-g45-lfm2.5-vl-450m-q4_0.json`, TG 31.95)
+- [ ] Bench JSON kmp Qwen Moto (unduh 537 MB di HP berjalan)
+- [ ] Bench JSON kmp di Sony (tunggu push model selesai)
 - [ ] APK kotlin-bench (tunggu bootstrap NDK llama.kt)
 - [ ] APK rn-bench (tunggu yarn install + gradle)
+
+Catatan scoped storage (temuan): di Android 15 targetSdk 35, path shared
+`/sdcard/Download/llama-bench-models` tidak bisa dibuka native (`MediaProvider
+permission denied`), jadi KMP mencatat `shared:false` + `modelPath` privat
+(fallback ADR-001). Berbagi 1 file tetap berlaku di perangkat lama/dengan
+akses All-files; di Android 15 perlu `MANAGE_EXTERNAL_STORAGE` + persetujuan
+pengguna atau SAF picker.
