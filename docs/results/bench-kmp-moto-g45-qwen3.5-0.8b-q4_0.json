@@ -1,0 +1,1 @@
+{"app":"kmp-bench","model":"qwen3.5-0.8b-q4_0","promptTokens":8,"genTokens":128,"prefillMs":9014,"decodeMs":9544,"pp":0.8875083203905036,"tg":13.411567476948868,"backend":"cpu","ctx":2048,"shared":true,"modelPath":"/sdcard/Download/llama-bench-models/qwen3.5-0.8b-q4_0.gguf","note":"shared"}

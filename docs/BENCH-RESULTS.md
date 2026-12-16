@@ -16,8 +16,8 @@ Baseline PocketPal (D1, CPU `n_gpu_layers 0`, ctx 2048/batch 512, dari screensho
 Target uji (prompt sama `Explain photosynthesis in one paragraph.`, ctx 2048, cpu):
 | Perangkat | Model | RN llama.rn PP/TG | KMP kmp-ai PP/TG | Kotlin llama.kt PP/TG |
 |---|---|---|---|---|
-| D1 moto g45 | Qwen3.5 0.8B Q4_0 | TODO apk | berjalan (537 MB unduh di HP) | TODO bootstrap+build |
-| D1 moto g45 | LFM2.5-VL 450M Q4_0 | TODO | **PP 46.05 / TG 31.95** (`docs/results/bench-kmp-moto-g45-lfm2.5-vl-450m-q4_0.json`, ctx 2048 cpu, fallback-private) | TODO |
+| D1 moto g45 | Qwen3.5 0.8B Q4_0 | TODO apk | **PP 0.89 / TG 13.41** (`docs/results/bench-kmp-moto-g45-qwen3.5-0.8b-q4_0.json`, ctx 2048 cpu, shared:true; PP termasuk mmap page-in 537 MB) | TODO bootstrap+build |
+| D1 moto g45 | LFM2.5-VL 450M Q4_0 | TODO | **PP 41.92 / TG 31.41** (`docs/results/bench-kmp-moto-g45-lfm2.5-vl-450m-q4_0.json`, ctx 2048 cpu, shared:true) | TODO |
 | D2 Sony 701SO | Qwen3.5 0.8B Q4_0 | TODO | TODO (minSdk 26 ok) | BLOCKED minSdk 29 vs API 28 (bukti install akan dilampirkan) |
 | D2 Sony 701SO | LFM2.5-VL 450M Q4_0 | TODO | TODO | BLOCKED (sama) |
 
