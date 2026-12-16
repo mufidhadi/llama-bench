@@ -27,5 +27,5 @@ dependencies {
   implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
   implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
   implementation("androidx.compose.material:material:1.7.0")
-  // After `scripts/bootstrap-llama-kt.sh`: implementation(project(":llama-kt"))
+  implementation(project(":llama-kt"))
 }
