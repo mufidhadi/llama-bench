@@ -1,0 +1,1 @@
+{"app":"kotlin-bench","model":"lfm2.5-vl-450m-q4_0","promptTokens":27,"genTokens":77,"prefillMs":140.058,"decodeMs":1358.58,"pp":192.77727798483485,"tg":56.67682433128708,"backend":"cpu","ctx":2048,"shared":false,"modelPath":"/data/user/0/com.llamabench.kotlin/files/lfm2.5-vl-450m-q4_0.gguf"}
