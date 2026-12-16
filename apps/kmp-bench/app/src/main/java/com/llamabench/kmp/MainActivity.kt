@@ -59,15 +59,72 @@ class MainActivity : ComponentActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     enableEdgeToEdge()
-    setContent { BenchApp() }
+    val autoModel = intent?.getStringExtra("model")
+    val autoBench = intent?.getBooleanExtra("autobench", false) ?: false
+    setContent { BenchApp(autoModel = autoModel, autoBench = autoBench) }
+  }
+}
+
+suspend fun headlessBench(appCtx: android.content.Context, modelIdSel: String): String {
+  // Headless load + benchmark, callable from UI or auto-bench intent.
+  // Returns the JSON string written to the shared dir.
+  // Tries the shared dir first (ADR-001); on scoped-storage denial falls back
+  // to a one-time app-private copy and records {"shared":false,"modelPath":…}.
+  var shared = true
+  var note = "shared"
+  val sharedFile = File(BenchStore.SHARED_DIR, "$modelIdSel.gguf")
+  val modelFile = try {
+    if (sharedFile.canRead() && sharedFile.length() > 0) sharedFile
+    else throw SecurityException("shared not readable: ${sharedFile.absolutePath}")
+  } catch (t: Throwable) {
+    shared = false
+    note = "fallback-private: ${t.message}"
+    val dst = File(appCtx.filesDir, "$modelIdSel.gguf")
+    if (!dst.exists() || dst.length() == 0L) {
+      val url = BenchStore.MODELS.first { it.first == modelIdSel }.third
+      URL(url).openStream().use { ins -> dst.outputStream().use { ous -> ins.copyTo(ous) } }
+    }
+    dst
+  }
+  val path = modelFile.absolutePath
+  val env = LlmEnvironment.default()
+  val eng = env.load(ModelSource.LocalFile(path), EngineConfig(contextSize = 2048, gpuLayers = 0))
+  try {
+    val prompt = BenchStore.PROMPT
+    val promptTokens = eng.countTokens(prompt)
+    val t0 = System.nanoTime()
+    var genTokens = 0
+    var firstTokenMs: Long? = null
+    eng.generate(prompt, SamplingParams(maxTokens = 128, temperature = 0f)).collect {
+      if (firstTokenMs == null) firstTokenMs = (System.nanoTime() - t0) / 1_000_000
+      genTokens++
+    }
+    val totalMs = (System.nanoTime() - t0) / 1_000_000
+    val prefill = firstTokenMs ?: totalMs
+    val decode = (totalMs - prefill).coerceAtLeast(1)
+    val pp = if (prefill > 0) promptTokens * 1000.0 / prefill else 0.0
+    val tg = if (decode > 0) genTokens * 1000.0 / decode else 0.0
+    val json =
+      """{"app":"kmp-bench","model":"$modelIdSel","promptTokens":$promptTokens,"genTokens":$genTokens,"prefillMs":$prefill,"decodeMs":$decode,"pp":$pp,"tg":$tg,"backend":"cpu","ctx":2048,"shared":$shared,"modelPath":"$path","note":"$note"}"""
+    android.util.Log.i("LlamaBench", json)
+    try {
+      File(BenchStore.SHARED_DIR, "bench-kmp-$modelIdSel.json").writeText(json)
+    } catch (_: Exception) {}
+    try {
+      File(appCtx.filesDir, "bench-kmp-$modelIdSel.json").writeText(json)
+    } catch (_: Exception) {}
+    return json
+  } finally {
+    eng.close()
   }
 }
 
 @Composable
-fun BenchApp() {
+fun BenchApp(autoModel: String? = null, autoBench: Boolean = false) {
   val scope = rememberCoroutineScope()
-  var modelId by remember { mutableStateOf(BenchStore.MODELS[0].first) }
-  var status by remember { mutableStateOf("idle") }
+  var modelId by remember { mutableStateOf(autoModel ?: BenchStore.MODELS[0].first) }
+  var status by remember { mutableStateOf(if (autoBench) "autobench…" else "idle") }
+  var autoDone by remember { mutableStateOf(false) }
   var progress by remember { mutableStateOf<Float?>(null) }
   var messages by remember { mutableStateOf(listOf<String>()) }
   var input by remember { mutableStateOf("") }
@@ -76,6 +133,23 @@ fun BenchApp() {
   var bench by remember { mutableStateOf<BenchResult?>(null) }
   var engine by remember { mutableStateOf<LlmEngine?>(null) }
   var session by remember { mutableStateOf<ChatSession?>(null) }
+
+  // Headless auto-bench via: am start -n com.llamabench.kmp/.MainActivity --es model <id> --ez autobench true
+  val appCtx = androidx.compose.ui.platform.LocalContext.current
+  androidx.compose.runtime.LaunchedEffect(autoBench, autoModel) {
+    if (autoBench && !autoDone && autoModel != null) {
+      autoDone = true
+      status = "autobench loading $autoModel…"
+      try {
+        val json =
+          withContext(Dispatchers.IO) { headlessBench(appCtx.applicationContext, autoModel) }
+        modelId = autoModel
+        status = "autobench done: $json"
+      } catch (t: Throwable) {
+        status = "autobench failed: ${t.message}"
+      }
+    }
+  }
 
   val pickImage =
     rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
