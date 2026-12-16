@@ -1,5 +1,6 @@
 package com.llamabench.kmp
 
+import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -59,6 +60,16 @@ class MainActivity : ComponentActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     enableEdgeToEdge()
+    renderFromIntent()
+  }
+
+  override fun onNewIntent(intent: Intent) {
+    super.onNewIntent(intent)
+    setIntent(intent)
+    renderFromIntent()
+  }
+
+  private fun renderFromIntent() {
     val autoModel = intent?.getStringExtra("model")
     val autoBench = intent?.getBooleanExtra("autobench", false) ?: false
     setContent { BenchApp(autoModel = autoModel, autoBench = autoBench) }
