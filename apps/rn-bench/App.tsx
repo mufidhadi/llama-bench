@@ -36,19 +36,31 @@ export default function App() {
   async function loadById(id: string) {
     const m = MODELS.find(x => x.id === id)!;
     setStatus('loading…');
-    const context = await initLlama({
-      model: `${SHARED_DIR}/${m.file}`,
-      n_ctx: 2048,
-      n_batch: 512,
-      n_ubatch: 512,
-      n_threads: 4,
-      n_gpu_layers: 0,
-      use_mmap: true,
-    });
-    ctxRef.current = context;
-    setCtx(context);
-    setStatus(`ready: ${id} (cpu, ctx 2048)`);
-    return context;
+    const candidates = [
+      `${SHARED_DIR}/${m.file}`,
+      `/data/user/0/com.llamabench.rn/files/${m.file}`,
+    ];
+    let lastErr: any = null;
+    for (const p of candidates) {
+      try {
+        const context = await initLlama({
+          model: p,
+          n_ctx: 2048,
+          n_batch: 512,
+          n_ubatch: 512,
+          n_threads: 4,
+          n_gpu_layers: 0,
+          use_mmap: true,
+        });
+        ctxRef.current = context;
+        setCtx(context);
+        setStatus(`ready: ${id} (cpu, ctx 2048)`);
+        return context;
+      } catch (e) {
+        lastErr = e;
+      }
+    }
+    throw lastErr;
   }
 
   async function load() {
@@ -63,9 +75,11 @@ export default function App() {
   useEffect(() => {
     (async () => {
       const url = await Linking.getInitialURL();
-      if (!url || !url.startsWith('llamabench://bench') || autoDone.current) return;
+      console.log('LlamaBench initialURL=' + url);
+      if (!url || url.indexOf('llamabench://bench') !== 0 || autoDone.current) return;
       autoDone.current = true;
-      const id = new URL(url).searchParams.get('model') ?? MODELS[0].id;
+      const m = /[?&]model=([^&]+)/.exec(url);
+      const id = (m && decodeURIComponent(m[1])) || MODELS[0].id;
       setModelId(id);
       try {
         setStatus(`autobench loading ${id}…`);
