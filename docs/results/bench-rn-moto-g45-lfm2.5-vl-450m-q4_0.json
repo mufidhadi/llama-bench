@@ -1,0 +1,1 @@
+12-16 13:39:23.251 32570 32731 I ReactNativeJS: LlamaBench {"app":"rn-bench","model":"lfm2.5-vl-450m-q4_0","promptTokens":7,"genTokens":84,"promptMs":58.404,"predictedMs":1817.8609999999999,"pp":119.85480446544756,"tg":46.20815342867249,"backend":"cpu","ctx":2048,"shared":true,"modelPath":"/sdcard/Download/llama-bench-models/lfm2.5-vl-450m-q4_0.gguf"}

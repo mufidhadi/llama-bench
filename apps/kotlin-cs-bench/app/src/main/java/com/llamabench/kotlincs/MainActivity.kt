@@ -42,7 +42,7 @@ class MainActivity : ComponentActivity() {
   )
 
   private var model: LlamaModel? = null
-  private var modelId: String = models[0].first
+  private var modelId: String = models[0].id
   private var thinkingEnabled: Boolean = true
   private var imageUri: Uri? = null
 
@@ -71,14 +71,10 @@ class MainActivity : ComponentActivity() {
   }
 
   private fun templatedPrompt(id: String, text: String): String {
-    val m = model
     val prefix = if (supportsThinking(id) && !thinkingEnabled) "[answer directly, no thinking] " else ""
-    return try {
-      val json = """[{"role":"system","content":"You are a helpful assistant."},{"role":"user","content":"$prefix$text"}]"""
-      m?.applyChatTemplate(json, true) ?: (prefix + text)
-    } catch (_: Exception) {
-      prefix + text
-    }
+    // Manual ChatML (avoid applyChatTemplate: absent in 0.1.0 AAR, present only on main)
+    return "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n" +
+      "<|im_start|>user\n$prefix$text<|im_end|>\n<|im_start|>assistant\n"
   }
 
   private suspend fun headlessBench(id: String): String {
