@@ -1,0 +1,200 @@
+{
+  "app": "bg-research",
+  "run": "1797485982",
+  "src": "control",
+  "model": "none",
+  "cond": "fg",
+  "fgs": true,
+  "iters": 2,
+  "startedAt": 1797485985024,
+  "device": {
+    "model": "701SO",
+    "manufacturer": "Sony",
+    "sdkInt": 28,
+    "release": "9",
+    "cores": 8,
+    "soc": ""
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 24,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "loadMs": 0,
+  "modelBytes": 0,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 24,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 65893,
+  "timeline": {
+    "readyAt": 1797485985098,
+    "triggerAt": 1797485985820,
+    "doneAt": 1797485996215
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 69111,
+      "wallMs": 5051,
+      "cpuMs": 1143,
+      "pssAfterKb": 70152
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 70220,
+      "wallMs": 5030,
+      "cpuMs": 360,
+      "pssAfterKb": 70544
+    }
+  ],
+  "tgAvg": null,
+  "ppAvg": null,
+  "wallMsAvg": 5040.5,
+  "cpuPctOfCore": 14.90923519492114,
+  "peakPssKb": 70544,
+  "host": {
+    "serial": "BH905CNG9A",
+    "elapsed_s": 11.9,
+    "sample_count": 18,
+    "cpu_pct_avg_of_core": 16.775063601784048,
+    "rss_peak_kb": 112608,
+    "vmhwm_max_kb": 113176,
+    "samples": [
+      {
+        "utime": 232,
+        "stime": 25,
+        "rss_kb": 111200,
+        "hwm_kb": 111296,
+        "t": 1797485986.080509
+      },
+      {
+        "utime": 246,
+        "stime": 29,
+        "rss_kb": 111404,
+        "hwm_kb": 113176,
+        "t": 1797485986.72841
+      },
+      {
+        "utime": 266,
+        "stime": 31,
+        "rss_kb": 111560,
+        "hwm_kb": 113176,
+        "t": 1797485987.352921
+      },
+      {
+        "utime": 274,
+        "stime": 32,
+        "rss_kb": 111584,
+        "hwm_kb": 113176,
+        "t": 1797485987.988805
+      },
+      {
+        "utime": 287,
+        "stime": 32,
+        "rss_kb": 111600,
+        "hwm_kb": 113176,
+        "t": 1797485988.630893
+      },
+      {
+        "utime": 304,
+        "stime": 32,
+        "rss_kb": 111948,
+        "hwm_kb": 113176,
+        "t": 1797485989.27406
+      },
+      {
+        "utime": 310,
+        "stime": 36,
+        "rss_kb": 111816,
+        "hwm_kb": 113176,
+        "t": 1797485989.910544
+      },
+      {
+        "utime": 319,
+        "stime": 36,
+        "rss_kb": 111832,
+        "hwm_kb": 113176,
+        "t": 1797485990.5692391
+      },
+      {
+        "utime": 329,
+        "stime": 44,
+        "rss_kb": 111916,
+        "hwm_kb": 113176,
+        "t": 1797485991.221706
+      },
+      {
+        "utime": 343,
+        "stime": 47,
+        "rss_kb": 112264,
+        "hwm_kb": 113176,
+        "t": 1797485991.857982
+      },
+      {
+        "utime": 347,
+        "stime": 48,
+        "rss_kb": 112284,
+        "hwm_kb": 113176,
+        "t": 1797485992.476705
+      },
+      {
+        "utime": 352,
+        "stime": 49,
+        "rss_kb": 112384,
+        "hwm_kb": 113176,
+        "t": 1797485993.0961971
+      },
+      {
+        "utime": 352,
+        "stime": 52,
+        "rss_kb": 112416,
+        "hwm_kb": 113176,
+        "t": 1797485993.7126799
+      },
+      {
+        "utime": 356,
+        "stime": 52,
+        "rss_kb": 112424,
+        "hwm_kb": 113176,
+        "t": 1797485994.338868
+      },
+      {
+        "utime": 360,
+        "stime": 53,
+        "rss_kb": 112608,
+        "hwm_kb": 113176,
+        "t": 1797485994.973529
+      },
+      {
+        "utime": 361,
+        "stime": 54,
+        "rss_kb": 112596,
+        "hwm_kb": 113176,
+        "t": 1797485995.597259
+      },
+      {
+        "utime": 364,
+        "stime": 54,
+        "rss_kb": 112580,
+        "hwm_kb": 113176,
+        "t": 1797485996.240045
+      },
+      {
+        "utime": 382,
+        "stime": 56,
+        "rss_kb": 111520,
+        "hwm_kb": 113176,
+        "t": 1797485996.870334
+      }
+    ]
+  }
+}
