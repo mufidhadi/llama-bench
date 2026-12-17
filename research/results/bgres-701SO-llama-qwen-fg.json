@@ -1,12 +1,12 @@
 {
   "app": "bg-research",
-  "run": "1797486003",
+  "run": "1797486086",
   "src": "llama",
   "model": "qwen",
   "cond": "fg",
   "fgs": true,
-  "iters": 1,
-  "startedAt": 1797486006489,
+  "iters": 3,
+  "startedAt": 1797486088975,
   "device": {
     "model": "701SO",
     "manufacturer": "Sony",
@@ -20,12 +20,12 @@
     "nativeLibDirBytes": 0,
     "filesDirBytes": 24,
     "cacheDirBytes": 0,
-    "dataDirBytes": 24,
+    "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
   "fgsStarted": true,
   "llamaLoaded": true,
-  "loadMs": 6251,
+  "loadMs": 2750,
   "modelBytes": 563036064,
   "storageAfterLoad": {
     "apkBytes": 102147348,
@@ -35,208 +35,348 @@
     "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
-  "pssAfterLoadKb": 1120557,
+  "pssAfterLoadKb": 1279947,
   "timeline": {
-    "readyAt": 1797486012892,
-    "triggerAt": 1797486013304,
-    "doneAt": 1797486027742
+    "readyAt": 1797486091827,
+    "triggerAt": 1797486092743,
+    "doneAt": 1797486133171
   },
   "runs": [
     {
       "run": 0,
-      "pssBeforeKb": 1127356,
-      "wallMs": 14195,
-      "cpuMs": 56490,
-      "pssAfterKb": 1008290,
+      "pssBeforeKb": 1281450,
+      "wallMs": 10915,
+      "cpuMs": 44439,
+      "pssAfterKb": 1286212,
       "promptN": 8,
-      "promptMs": 267.764,
-      "promptPerSec": 29.877055914910144,
+      "promptMs": 228.03,
+      "promptPerSec": 35.08310310046924,
       "predN": 127,
-      "predMs": 13882.533,
-      "predPerSec": 9.14818642966669,
+      "predMs": 10667.983999999999,
+      "predPerSec": 11.904779759699679,
+      "textPreview": "\n\n<think>\n\n</think>\n\nPhotosynthesis is the fundamental biological process by which green plants, algae, and some bacteria convert light energy into chemical ene"
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 1286376,
+      "wallMs": 13632,
+      "cpuMs": 54866,
+      "pssAfterKb": 1281612,
+      "promptN": 8,
+      "promptMs": 309.081,
+      "promptPerSec": 25.88318272556385,
+      "predN": 127,
+      "predMs": 13319.657,
+      "predPerSec": 9.534780062279381,
+      "textPreview": "\n\n<think>\n\n</think>\n\nPhotosynthesis is the fundamental biological process by which green plants, algae, and some bacteria convert light energy into chemical ene"
+    },
+    {
+      "run": 2,
+      "pssBeforeKb": 1281244,
+      "wallMs": 15004,
+      "cpuMs": 60025,
+      "pssAfterKb": 1260529,
+      "promptN": 8,
+      "promptMs": 371.39300000000003,
+      "promptPerSec": 21.540524457919236,
+      "predN": 127,
+      "predMs": 14628.737,
+      "predPerSec": 8.681542364183594,
       "textPreview": "\n\n<think>\n\n</think>\n\nPhotosynthesis is the fundamental biological process by which green plants, algae, and some bacteria convert light energy into chemical ene"
     }
   ],
-  "tgAvg": 9.14818642966669,
-  "ppAvg": 29.877055914910144,
-  "wallMsAvg": 14195,
-  "cpuPctOfCore": 397.9570271222261,
-  "peakPssKb": 1120557,
+  "tgAvg": 10.04036739538755,
+  "ppAvg": 27.502270094650772,
+  "wallMsAvg": 13183.666666666666,
+  "cpuPctOfCore": 402.8469570933731,
+  "peakPssKb": 1286212,
   "host": {
     "serial": "BH905CNG9A",
-    "elapsed_s": 16.2,
-    "sample_count": 24,
-    "cpu_pct_avg_of_core": 377.90857422548925,
-    "rss_peak_kb": 1149496,
-    "vmhwm_max_kb": 1149516,
+    "elapsed_s": 42.1,
+    "sample_count": 66,
+    "cpu_pct_avg_of_core": 391.50491607266724,
+    "rss_peak_kb": 1325384,
+    "vmhwm_max_kb": 1325588,
     "samples": [
       {
-        "utime": 534,
-        "stime": 190,
-        "rss_kb": 1145904,
-        "hwm_kb": 1145928,
-        "t": 1797486013.546826
+        "utime": 468,
+        "stime": 112,
+        "rss_kb": 1317364,
+        "hwm_kb": 1317388,
+        "t": 1797486093.028374
       },
       {
-        "utime": 736,
-        "stime": 192,
-        "rss_kb": 1149008,
-        "hwm_kb": 1149424,
-        "t": 1797486014.173679
+        "utime": 695,
+        "stime": 113,
+        "rss_kb": 1321076,
+        "hwm_kb": 1321344,
+        "t": 1797486093.68879
       },
       {
-        "utime": 995,
-        "stime": 194,
-        "rss_kb": 1149220,
-        "hwm_kb": 1149424,
-        "t": 1797486014.842643
+        "utime": 958,
+        "stime": 114,
+        "rss_kb": 1321104,
+        "hwm_kb": 1321344,
+        "t": 1797486094.330422
       },
       {
-        "utime": 1249,
-        "stime": 197,
-        "rss_kb": 1149224,
-        "hwm_kb": 1149424,
-        "t": 1797486015.480523
+        "utime": 1229,
+        "stime": 114,
+        "rss_kb": 1321580,
+        "hwm_kb": 1321736,
+        "t": 1797486094.971627
       },
       {
-        "utime": 1508,
-        "stime": 198,
-        "rss_kb": 1149428,
-        "hwm_kb": 1149428,
-        "t": 1797486016.123595
+        "utime": 1492,
+        "stime": 117,
+        "rss_kb": 1321684,
+        "hwm_kb": 1321736,
+        "t": 1797486095.618858
       },
       {
-        "utime": 1770,
-        "stime": 201,
-        "rss_kb": 1149468,
-        "hwm_kb": 1149468,
-        "t": 1797486016.806442
+        "utime": 1749,
+        "stime": 118,
+        "rss_kb": 1321696,
+        "hwm_kb": 1321736,
+        "t": 1797486096.254409
       },
       {
-        "utime": 2034,
-        "stime": 201,
-        "rss_kb": 1149496,
-        "hwm_kb": 1149516,
-        "t": 1797486017.434835
+        "utime": 2018,
+        "stime": 118,
+        "rss_kb": 1321724,
+        "hwm_kb": 1321944,
+        "t": 1797486096.906563
       },
       {
-        "utime": 2291,
-        "stime": 201,
-        "rss_kb": 1141524,
-        "hwm_kb": 1149516,
-        "t": 1797486018.0824032
+        "utime": 2274,
+        "stime": 118,
+        "rss_kb": 1321652,
+        "hwm_kb": 1321944,
+        "t": 1797486097.5318122
       },
       {
-        "utime": 2552,
-        "stime": 203,
-        "rss_kb": 1126108,
-        "hwm_kb": 1149516,
-        "t": 1797486018.737292
+        "utime": 2524,
+        "stime": 119,
+        "rss_kb": 1321664,
+        "hwm_kb": 1321944,
+        "t": 1797486098.15013
       },
       {
-        "utime": 2820,
-        "stime": 205,
-        "rss_kb": 1117264,
-        "hwm_kb": 1149516,
-        "t": 1797486019.412736
+        "utime": 2780,
+        "stime": 120,
+        "rss_kb": 1321912,
+        "hwm_kb": 1321944,
+        "t": 1797486098.7780092
       },
       {
-        "utime": 3095,
-        "stime": 206,
-        "rss_kb": 1087688,
-        "hwm_kb": 1149516,
-        "t": 1797486020.1033118
+        "utime": 3030,
+        "stime": 120,
+        "rss_kb": 1321916,
+        "hwm_kb": 1321944,
+        "t": 1797486099.394686
       },
       {
-        "utime": 3357,
-        "stime": 212,
-        "rss_kb": 1085340,
-        "hwm_kb": 1149516,
-        "t": 1797486020.799467
+        "utime": 3275,
+        "stime": 121,
+        "rss_kb": 1321916,
+        "hwm_kb": 1321944,
+        "t": 1797486100.00368
       },
       {
-        "utime": 3641,
-        "stime": 212,
-        "rss_kb": 1084868,
-        "hwm_kb": 1149516,
-        "t": 1797486021.483232
+        "utime": 3517,
+        "stime": 121,
+        "rss_kb": 1321916,
+        "hwm_kb": 1321944,
+        "t": 1797486100.6041758
       },
       {
-        "utime": 3907,
-        "stime": 215,
-        "rss_kb": 1081908,
-        "hwm_kb": 1149516,
-        "t": 1797486022.200808
+        "utime": 3760,
+        "stime": 121,
+        "rss_kb": 1321904,
+        "hwm_kb": 1321944,
+        "t": 1797486101.207264
       },
       {
-        "utime": 4185,
-        "stime": 218,
-        "rss_kb": 1077968,
-        "hwm_kb": 1149516,
-        "t": 1797486022.855649
+        "utime": 4003,
+        "stime": 122,
+        "rss_kb": 1321896,
+        "hwm_kb": 1321944,
+        "t": 1797486101.811233
       },
       {
-        "utime": 4447,
-        "stime": 219,
-        "rss_kb": 1075288,
-        "hwm_kb": 1149516,
-        "t": 1797486023.5278678
+        "utime": 4248,
+        "stime": 122,
+        "rss_kb": 1321896,
+        "hwm_kb": 1321944,
+        "t": 1797486102.420753
       },
       {
-        "utime": 4698,
-        "stime": 219,
-        "rss_kb": 1062560,
-        "hwm_kb": 1149516,
-        "t": 1797486024.174124
+        "utime": 4504,
+        "stime": 122,
+        "rss_kb": 1322228,
+        "hwm_kb": 1322520,
+        "t": 1797486103.050365
       },
       {
-        "utime": 4949,
-        "stime": 222,
-        "rss_kb": 1062632,
-        "hwm_kb": 1149516,
-        "t": 1797486024.796347
+        "utime": 4757,
+        "stime": 123,
+        "rss_kb": 1322124,
+        "hwm_kb": 1322520,
+        "t": 1797486103.680358
       },
       {
-        "utime": 5197,
-        "stime": 223,
-        "rss_kb": 1062628,
-        "hwm_kb": 1149516,
-        "t": 1797486025.4189372
+        "utime": 4928,
+        "stime": 124,
+        "rss_kb": 1322208,
+        "hwm_kb": 1323064,
+        "t": 1797486104.323554
       },
       {
-        "utime": 5440,
-        "stime": 226,
-        "rss_kb": 1059072,
-        "hwm_kb": 1149516,
-        "t": 1797486026.052831
+        "utime": 5182,
+        "stime": 126,
+        "rss_kb": 1325376,
+        "hwm_kb": 1325588,
+        "t": 1797486104.953543
       },
       {
-        "utime": 5684,
-        "stime": 230,
-        "rss_kb": 1049072,
-        "hwm_kb": 1149516,
-        "t": 1797486026.687663
+        "utime": 5433,
+        "stime": 126,
+        "rss_kb": 1325384,
+        "hwm_kb": 1325588,
+        "t": 1797486105.577256
       },
       {
-        "utime": 5932,
-        "stime": 231,
-        "rss_kb": 1038224,
-        "hwm_kb": 1149516,
-        "t": 1797486027.3206458
+        "utime": 5687,
+        "stime": 127,
+        "rss_kb": 1322520,
+        "hwm_kb": 1325588,
+        "t": 1797486106.212094
       },
       {
-        "utime": 6149,
-        "stime": 233,
-        "rss_kb": 1029780,
-        "hwm_kb": 1149516,
-        "t": 1797486027.948447
+        "utime": 5942,
+        "stime": 129,
+        "rss_kb": 1322552,
+        "hwm_kb": 1325588,
+        "t": 1797486106.8444228
       },
       {
-        "utime": 6174,
-        "stime": 237,
-        "rss_kb": 1026384,
-        "hwm_kb": 1149516,
-        "t": 1797486028.5954392
+        "utime": 6200,
+        "stime": 130,
+        "rss_kb": 1320852,
+        "hwm_kb": 1325588,
+        "t": 1797486107.473228
+      },
+      {
+        "utime": 6447,
+        "stime": 132,
+        "rss_kb": 1320852,
+        "hwm_kb": 1325588,
+        "t": 1797486108.094794
+      },
+      {
+        "utime": 6696,
+        "stime": 133,
+        "rss_kb": 1320852,
+        "hwm_kb": 1325588,
+        "t": 1797486108.718984
+      },
+      {
+        "utime": 6951,
+        "stime": 133,
+        "rss_kb": 1320860,
+        "hwm_kb": 1325588,
+        "t": 1797486109.350098
+      },
+      {
+        "utime": 7201,
+        "stime": 135,
+        "rss_kb": 1320860,
+        "hwm_kb": 1325588,
+        "t": 1797486109.974356
+      },
+      {
+        "utime": 7460,
+        "stime": 136,
+        "rss_kb": 1321108,
+        "hwm_kb": 1325588,
+        "t": 1797486110.6436749
+      },
+      {
+        "utime": 7742,
+        "stime": 136,
+        "rss_kb": 1319404,
+        "hwm_kb": 1325588,
+        "t": 1797486111.323337
+      },
+      {
+        "utime": 8002,
+        "stime": 136,
+        "rss_kb": 1319404,
+        "hwm_kb": 1325588,
+        "t": 1797486111.963665
+      },
+      {
+        "utime": 8250,
+        "stime": 136,
+        "rss_kb": 1319260,
+        "hwm_kb": 1325588,
+        "t": 1797486112.579508
+      },
+      {
+        "utime": 8506,
+        "stime": 137,
+        "rss_kb": 1319260,
+        "hwm_kb": 1325588,
+        "t": 1797486113.220793
+      },
+      {
+        "utime": 8762,
+        "stime": 137,
+        "rss_kb": 1319256,
+        "hwm_kb": 1325588,
+        "t": 1797486113.852457
+      },
+      {
+        "utime": 9016,
+        "stime": 138,
+        "rss_kb": 1319256,
+        "hwm_kb": 1325588,
+        "t": 1797486114.485376
+      },
+      {
+        "utime": 9268,
+        "stime": 141,
+        "rss_kb": 1319260,
+        "hwm_kb": 1325588,
+        "t": 1797486115.116414
+      },
+      {
+        "utime": 9511,
+        "stime": 143,
+        "rss_kb": 1319504,
+        "hwm_kb": 1325588,
+        "t": 1797486115.727458
+      },
+      {
+        "utime": 9767,
+        "stime": 143,
+        "rss_kb": 1319504,
+        "hwm_kb": 1325588,
+        "t": 1797486116.361043
+      },
+      {
+        "utime": 10021,
+        "stime": 143,
+        "rss_kb": 1319316,
+        "hwm_kb": 1325588,
+        "t": 1797486117.0078862
+      },
+      {
+        "utime": 10275,
+        "stime": 144,
+        "rss_kb": 1319108,
+        "hwm_kb": 1325588,
+        "t": 1797486117.644174
       }
     ]
   }

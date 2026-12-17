@@ -2,3 +2,126 @@
 ==============================================================
 >>> BH905CNG9A control none fg --iters 3
 ==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=control&model=none&cond=fg&fgs=1&run=1797486035&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 2.8s
+ready: {"run":"1797486035","src":"control","model":"none","cond":"fg","fgs":true,"readyAt":1797486039679,"state":"ready"}
+pid: 27387
+triggered
+saved: research/results/bgres-701SO-control-none-fg.json
+tgAvg= None ppAvg= None peakPssKb= 73463 cpuPctOfCore= 19.3 hostCpu%= 20.6 hostRssPeakKb= 107440
+
+==============================================================
+>>> BH905CNG9A control none bg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=control&model=none&cond=bg&fgs=1&run=1797486060&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 2.2s
+ready: {"run":"1797486060","src":"control","model":"none","cond":"bg","fgs":true,"readyAt":1797486063057,"state":"ready"}
+pid: 27685
+top after HOME: 
+triggered
+saved: research/results/bgres-701SO-control-none-bg.json
+tgAvg= None ppAvg= None peakPssKb= 75141 cpuPctOfCore= 2.0 hostCpu%= 2.9 hostRssPeakKb= 110204
+
+==============================================================
+>>> BH905CNG9A llama qwen fg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=llama&model=qwen&cond=fg&fgs=1&run=1797486086&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 5.0s
+ready: {"run":"1797486086","src":"llama","model":"qwen","cond":"fg","fgs":true,"readyAt":1797486091827,"state":"ready"}
+pid: 28006
+triggered
+saved: research/results/bgres-701SO-llama-qwen-fg.json
+tgAvg= 10.04036739538755 ppAvg= 27.502270094650772 peakPssKb= 1286212 cpuPctOfCore= 402.8 hostCpu%= 391.5 hostRssPeakKb= 1325384
+
+==============================================================
+>>> BH905CNG9A llama lfm fg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=llama&model=lfm&cond=fg&fgs=1&run=1797486137&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 3.9s
+ready: {"run":"1797486137","src":"llama","model":"lfm","cond":"fg","fgs":true,"readyAt":1797486142379,"state":"ready"}
+pid: 28741
+triggered
+saved: research/results/bgres-701SO-llama-lfm-fg.json
+tgAvg= 21.583509827548568 ppAvg= 43.20852320265218 peakPssKb= 494184 cpuPctOfCore= 403.8 hostCpu%= 376.0 hostRssPeakKb= 533940
+
+==============================================================
+>>> BH905CNG9A cactus needle fg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=cactus&model=needle&cond=fg&fgs=1&run=1797486159&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 3.3s
+ready: {"run":"1797486159","src":"cactus","model":"needle","cond":"fg","fgs":true,"readyAt":1797486164337,"state":"ready"}
+pid: 29035
+triggered
+saved: research/results/bgres-701SO-cactus-needle-fg.json
+tgAvg= 73.3 ppAvg= 157.16666666666666 peakPssKb= 176846 cpuPctOfCore= 408.7 hostCpu%= 294.2 hostRssPeakKb= 217064
+
+==============================================================
+>>> BH905CNG9A cactus mirage fg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=cactus&model=mirage&cond=fg&fgs=1&run=1797486171&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 2.8s
+ready: {"run":"1797486171","src":"cactus","model":"mirage","cond":"fg","fgs":true,"readyAt":1797486175127,"state":"ready"}
+pid: 29186
+triggered
+saved: research/results/bgres-701SO-cactus-mirage-fg.json
+tgAvg= None ppAvg= None peakPssKb= 249283 cpuPctOfCore= 388.5 hostCpu%= 376.9 hostRssPeakKb= 290996
+
+==============================================================
+>>> BH905CNG9A llama qwen bg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=llama&model=qwen&cond=bg&fgs=1&run=1797486195&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 6.2s
+ready: {"run":"1797486195","src":"llama","model":"qwen","cond":"bg","fgs":true,"readyAt":1797486202936,"state":"ready"}
+pid: 29554
+top after HOME: 
+triggered
+saved: research/results/bgres-701SO-llama-qwen-bg.json
+tgAvg= 9.249344590358112 ppAvg= 25.010408374766758 peakPssKb= 1273801 cpuPctOfCore= 395.0 hostCpu%= 384.6 hostRssPeakKb= 1242924
+
+==============================================================
+>>> BH905CNG9A llama lfm bg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=llama&model=lfm&cond=bg&fgs=1&run=1797486253&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 5.5s
+ready: {"run":"1797486253","src":"llama","model":"lfm","cond":"bg","fgs":true,"readyAt":1797486260174,"state":"ready"}
+pid: 30246
+top after HOME: 
+triggered
+saved: research/results/bgres-701SO-llama-lfm-bg.json
+tgAvg= 20.261758075305973 ppAvg= 42.01621492495763 peakPssKb= 501558 cpuPctOfCore= 392.7 hostCpu%= 376.1 hostRssPeakKb= 533556
+
+==============================================================
+>>> BH905CNG9A cactus needle bg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=cactus&model=needle&cond=bg&fgs=1&run=1797486281&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 3.9s
+ready: {"run":"1797486281","src":"cactus","model":"needle","cond":"bg","fgs":true,"readyAt":1797486286219,"state":"ready"}
+pid: 30639
+top after HOME: 
+triggered
+saved: research/results/bgres-701SO-cactus-needle-bg.json
+tgAvg= 61 ppAvg= 126.30000000000001 peakPssKb= 178486 cpuPctOfCore= 394.8 hostCpu%= 331.4 hostRssPeakKb= 217256
+
+==============================================================
+>>> BH905CNG9A cactus mirage bg --iters 3
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=cactus&model=mirage&cond=bg&fgs=1&run=1797486296&iters=3 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 2.8s
+ready: {"run":"1797486296","src":"cactus","model":"mirage","cond":"bg","fgs":true,"readyAt":1797486299966,"state":"ready"}
+pid: 30877
+top after HOME: 
+triggered
+saved: research/results/bgres-701SO-cactus-mirage-bg.json
+tgAvg= None ppAvg= None peakPssKb= 248499 cpuPctOfCore= 387.2 hostCpu%= 370.6 hostRssPeakKb= 286840
+
+==============================================================
+>>> BH905CNG9A llama lfm bg --fgs 0 --iters 1 --timeout 60 --suffix nofgs
+==============================================================
+start: Starting: Intent { act=android.intent.action.VIEW dat=bgresearch://run?src=llama&model=lfm&cond=bg&fgs=0&run=1797486323&iters=1 cmp=com.llamabench.bgresearch/.MainActivity }
+READY after 2.8s
+ready: {"run":"1797486323","src":"llama","model":"lfm","cond":"bg","fgs":false,"readyAt":1797486327614,"state":"ready"}
+pid: 31222
+top after HOME: 
+triggered
+saved: research/results/bgres-701SO-llama-lfm-bg-nofgs.json
+tgAvg= 16.55688205527673 ppAvg= 39.994743547990836 peakPssKb= 491285 cpuPctOfCore= 381.4 hostCpu%= 344.7 hostRssPeakKb= 533360

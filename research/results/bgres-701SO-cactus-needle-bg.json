@@ -1,0 +1,144 @@
+{
+  "app": "bg-research",
+  "run": "1797486281",
+  "src": "cactus",
+  "model": "needle",
+  "cond": "bg",
+  "fgs": true,
+  "iters": 3,
+  "startedAt": 1797486285488,
+  "device": {
+    "model": "701SO",
+    "manufacturer": "Sony",
+    "sdkInt": 28,
+    "release": "9",
+    "cores": 8,
+    "soc": ""
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "cactusLoadRc": 0,
+  "cactusModels": 1,
+  "cactusInitRc": 61,
+  "loadMs": 625,
+  "modelBytes": 35335380,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 178486,
+  "timeline": {
+    "readyAt": 1797486286219,
+    "triggerAt": 1797486289570,
+    "doneAt": 1797486292673
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 179463,
+      "wallMs": 864,
+      "cpuMs": 3399,
+      "pssAfterKb": 162168,
+      "decodeTps": 59,
+      "prefillTps": 145.7,
+      "type": "call",
+      "success": true,
+      "confidence": 0.2439,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis'.\",\"confidence\":0.2439,\"prefill_tps\":145.7,\"decod"
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 162216,
+      "wallMs": 866,
+      "cpuMs": 3430,
+      "pssAfterKb": 162285,
+      "decodeTps": 62,
+      "prefillTps": 111.4,
+      "type": "call",
+      "success": true,
+      "confidence": 0.2439,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis'.\",\"confidence\":0.2439,\"prefill_tps\":111.4,\"decod"
+    },
+    {
+      "run": 2,
+      "pssBeforeKb": 162321,
+      "wallMs": 853,
+      "cpuMs": 3369,
+      "pssAfterKb": 162245,
+      "decodeTps": 62,
+      "prefillTps": 121.8,
+      "type": "call",
+      "success": true,
+      "confidence": 0.2439,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis'.\",\"confidence\":0.2439,\"prefill_tps\":121.8,\"decod"
+    }
+  ],
+  "tgAvg": 61,
+  "ppAvg": 126.30000000000001,
+  "wallMsAvg": 861,
+  "cpuPctOfCore": 394.8122338366241,
+  "peakPssKb": 178486,
+  "host": {
+    "serial": "BH905CNG9A",
+    "elapsed_s": 4.2,
+    "sample_count": 6,
+    "cpu_pct_avg_of_core": 331.4379160840109,
+    "rss_peak_kb": 217256,
+    "vmhwm_max_kb": 217432,
+    "samples": [
+      {
+        "utime": 542,
+        "stime": 84,
+        "rss_kb": 216692,
+        "hwm_kb": 216692,
+        "t": 1797486289.8533099
+      },
+      {
+        "utime": 687,
+        "stime": 164,
+        "rss_kb": 217256,
+        "hwm_kb": 217256,
+        "t": 1797486290.477509
+      },
+      {
+        "utime": 805,
+        "stime": 231,
+        "rss_kb": 199628,
+        "hwm_kb": 217432,
+        "t": 1797486291.108812
+      },
+      {
+        "utime": 977,
+        "stime": 307,
+        "rss_kb": 199272,
+        "hwm_kb": 217432,
+        "t": 1797486291.733446
+      },
+      {
+        "utime": 1087,
+        "stime": 376,
+        "rss_kb": 199576,
+        "hwm_kb": 217432,
+        "t": 1797486292.35136
+      },
+      {
+        "utime": 1196,
+        "stime": 467,
+        "rss_kb": 199660,
+        "hwm_kb": 217432,
+        "t": 1797486292.982101
+      }
+    ]
+  }
+}
