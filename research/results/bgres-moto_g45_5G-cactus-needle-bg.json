@@ -1,0 +1,90 @@
+{
+  "app": "bg-research",
+  "run": "1797485128",
+  "src": "cactus",
+  "model": "needle",
+  "cond": "bg",
+  "fgs": true,
+  "iters": 1,
+  "startedAt": 1797485130600,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "cactusLoadRc": 0,
+  "cactusModels": 1,
+  "cactusInitRc": 61,
+  "loadMs": 288,
+  "modelBytes": 35335380,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 218402,
+  "timeline": {
+    "readyAt": 1797485130958,
+    "triggerAt": 1797485134018,
+    "doneAt": 1797485134644
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 218402,
+      "wallMs": 619,
+      "cpuMs": 1198,
+      "pssAfterKb": 218402,
+      "decodeTps": 101.6,
+      "prefillTps": 164,
+      "type": "call",
+      "success": true,
+      "confidence": 0.4655,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
+    }
+  ],
+  "tgAvg": 101.6,
+  "ppAvg": 164,
+  "wallMsAvg": 619,
+  "cpuPctOfCore": 193.53796445880454,
+  "peakPssKb": 218402,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 1.7,
+    "sample_count": 2,
+    "cpu_pct_avg_of_core": 192.72592394093294,
+    "rss_peak_kb": 269228,
+    "vmhwm_max_kb": 292348,
+    "samples": [
+      {
+        "utime": 401,
+        "stime": 52,
+        "rss_kb": 259828,
+        "hwm_kb": 292348,
+        "t": 1797485135.3692539
+      },
+      {
+        "utime": 473,
+        "stime": 99,
+        "rss_kb": 269228,
+        "hwm_kb": 292348,
+        "t": 1797485135.986711
+      }
+    ]
+  }
+}

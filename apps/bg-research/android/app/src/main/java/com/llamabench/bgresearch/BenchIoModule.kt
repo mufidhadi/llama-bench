@@ -98,11 +98,9 @@ class BenchIoModule(rc: ReactApplicationContext) : ReactContextBaseJavaModule(rc
         val o = JSONObject()
         o.put("pid", pid)
         o.put("totalPssKb", mi.totalPss)
-        o.put("nativePssKb", if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) mi.getMemoryStat("summary.native-pss").toLongOrNull() ?: -1L else -1L)
-        o.put("javaHeapKb", mi.dalvikPss)
-        o.put("summaryTotalPssKb", mi.totalPss)
-        val stat = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) mi.getMemoryStat("summary.total-pss") else null
-        o.put("summaryTotalPssStat", stat ?: "")
+        o.put("nativePssKb", mi.nativePss)
+        o.put("dalvikPssKb", mi.dalvikPss)
+        o.put("otherPssKb", mi.otherPss)
         o.toString()
     }
 

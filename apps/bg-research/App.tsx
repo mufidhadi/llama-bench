@@ -13,6 +13,22 @@ const SHARED = '/sdcard/Download/llama-bench-models';
 const PROMPT = 'Explain photosynthesis in one paragraph.';
 const IMAGE = `${SHARED}/mirage-overview.png`;
 
+// One tool schema so Needle actually decodes a tool call (with tools=[] it returns
+// an empty call with decode_tps=0).
+const NEEDLE_TOOLS = JSON.stringify([
+  {
+    name: 'answer',
+    description: 'Answer the user question in one paragraph',
+    parameters: {
+      type: 'object',
+      properties: {
+        text: {type: 'string', description: 'the answer text'},
+      },
+      required: ['text'],
+    },
+  },
+]);
+
 const MODELS: Record<string, {file: string; kind: string}> = {
   qwen: {file: 'qwen3.5-0.8b-q4_0.gguf', kind: 'llama'},
   lfm: {file: 'lfm2.5-vl-450m-q4_0.gguf', kind: 'llama'},
@@ -100,7 +116,7 @@ async function runSequence(cfg: Record<string, string>, say: (s: string) => void
       out.cactusLoadRc = await cactus.loadModel(modelPath);
       out.cactusModels = await cactus.models();
       if (model === 'needle') {
-        out.cactusInitRc = await cactus.init('You are a helpful assistant.', '[]', '');
+        out.cactusInitRc = await cactus.init('You are a helpful assistant.', NEEDLE_TOOLS, '');
       }
     }
   } catch (e: any) {
@@ -225,8 +241,10 @@ async function runSequence(cfg: Record<string, string>, say: (s: string) => void
             : String(outStr).slice(0, 400),
         };
       } else {
-        // control: idle window, no LLM
-        await sleep(5000);
+        // control: idle window, no LLM.
+        // NOTE: JS setTimeout is paused by RN's JavaTimerManager while the host activity is
+        // paused (background), so wait on the native side instead.
+        await io.waitForFile(`${SHARED}/__never__-${runId}-${i}`, 5000);
         const wall = Date.now() - t0;
         const cpu1 = await io.cpuTimeMs();
         const memAfter = JSON.parse(await io.memInfo());

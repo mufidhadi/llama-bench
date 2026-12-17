@@ -1,0 +1,103 @@
+{
+  "app": "bg-research",
+  "run": "1797484914",
+  "src": "cactus",
+  "model": "needle",
+  "cond": "fg",
+  "fgs": true,
+  "iters": 2,
+  "startedAt": 1797484915510,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "cactusLoadRc": 0,
+  "cactusModels": 1,
+  "cactusInitRc": 61,
+  "loadMs": 351,
+  "modelBytes": 35335380,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 218610,
+  "timeline": {
+    "readyAt": 1797484915927,
+    "triggerAt": 1797484916755,
+    "doneAt": 1797484917233
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 218610,
+      "wallMs": 227,
+      "cpuMs": 445,
+      "pssAfterKb": 218610,
+      "decodeTps": 268.7,
+      "prefillTps": 551.7,
+      "type": "call",
+      "success": true,
+      "confidence": 0.4655,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 218610,
+      "wallMs": 235,
+      "cpuMs": 596,
+      "pssAfterKb": 218610,
+      "decodeTps": 258.8,
+      "prefillTps": 503.5,
+      "type": "call",
+      "success": true,
+      "confidence": 0.4655,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
+    }
+  ],
+  "tgAvg": 263.75,
+  "ppAvg": 527.6,
+  "wallMsAvg": 231,
+  "cpuPctOfCore": 225.32467532467533,
+  "peakPssKb": 218610,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 1.8,
+    "sample_count": 2,
+    "cpu_pct_avg_of_core": 177.31172054200323,
+    "rss_peak_kb": 268764,
+    "vmhwm_max_kb": 289644,
+    "samples": [
+      {
+        "utime": 379,
+        "stime": 55,
+        "rss_kb": 258856,
+        "hwm_kb": 289644,
+        "t": 1797484918.131807
+      },
+      {
+        "utime": 458,
+        "stime": 88,
+        "rss_kb": 268764,
+        "hwm_kb": 289644,
+        "t": 1797484918.763463
+      }
+    ]
+  }
+}

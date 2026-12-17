@@ -1,0 +1,120 @@
+{
+  "app": "bg-research",
+  "run": "1797484924",
+  "src": "cactus",
+  "model": "mirage",
+  "cond": "fg",
+  "fgs": true,
+  "iters": 2,
+  "startedAt": 1797484925950,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "cactusLoadRc": 0,
+  "cactusModels": 4,
+  "loadMs": 229,
+  "modelBytes": 21611043,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 197435,
+  "timeline": {
+    "readyAt": 1797484926260,
+    "triggerAt": 1797484926787,
+    "doneAt": 1797484930008
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 197435,
+      "wallMs": 1848,
+      "cpuMs": 3584,
+      "pssAfterKb": 197435,
+      "responsePreview": "{\"objects\":[{\"id\":1,\"name\":\"text\",\"bbox\":[40,13,168,38],\"score\":0.411,\"mask\":[51,17,45,24,46,34,51,38,160,37,163,34,165,24,160,19],\"position\":\"on screen\",\"description\":{\"color\":\"white\"}},{\"id\":1,\"name\":\"text\",\"bbox\":[38,67,299,150],\"score\":0.549,\"mask\":[51,67,47,72,45,120,47,139,51,143,145,144,160,135,176,144,207,144,215,153,223,154,254,153,257,149,262,137,277,144,285,144,294,139,297,130,297,91,29"
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 197435,
+      "wallMs": 1357,
+      "cpuMs": 2782,
+      "pssAfterKb": 197435,
+      "responsePreview": "{\"objects\":[{\"id\":1,\"name\":\"text\",\"bbox\":[40,13,168,38],\"score\":0.411,\"mask\":[51,17,45,24,46,34,51,38,160,37,163,34,165,24,160,19],\"position\":\"on screen\",\"description\":{\"color\":\"white\"}},{\"id\":1,\"name\":\"text\",\"bbox\":[38,67,299,150],\"score\":0.549,\"mask\":[51,67,47,72,45,120,47,139,51,143,145,144,160,135,176,144,207,144,215,153,223,154,254,153,257,149,262,137,277,144,285,144,294,139,297,130,297,91,29"
+    }
+  ],
+  "tgAvg": null,
+  "ppAvg": null,
+  "wallMsAvg": 1602.5,
+  "cpuPctOfCore": 198.62714508580345,
+  "peakPssKb": 197435,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 4.3,
+    "sample_count": 6,
+    "cpu_pct_avg_of_core": 199.26179725580752,
+    "rss_peak_kb": 328948,
+    "vmhwm_max_kb": 345256,
+    "samples": [
+      {
+        "utime": 363,
+        "stime": 55,
+        "rss_kb": 279784,
+        "hwm_kb": 279784,
+        "t": 1797484928.18809
+      },
+      {
+        "utime": 444,
+        "stime": 84,
+        "rss_kb": 307212,
+        "hwm_kb": 307212,
+        "t": 1797484928.823659
+      },
+      {
+        "utime": 560,
+        "stime": 101,
+        "rss_kb": 311208,
+        "hwm_kb": 311208,
+        "t": 1797484929.461926
+      },
+      {
+        "utime": 654,
+        "stime": 133,
+        "rss_kb": 328172,
+        "hwm_kb": 336116,
+        "t": 1797484930.0983539
+      },
+      {
+        "utime": 778,
+        "stime": 142,
+        "rss_kb": 328420,
+        "hwm_kb": 336116,
+        "t": 1797484930.7375062
+      },
+      {
+        "utime": 883,
+        "stime": 169,
+        "rss_kb": 328948,
+        "hwm_kb": 345256,
+        "t": 1797484931.369834
+      }
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "app": "bg-research",
+  "run": "1797485105",
+  "src": "control",
+  "model": "none",
+  "cond": "bg",
+  "fgs": true,
+  "iters": 2,
+  "startedAt": 1797485107252,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "loadMs": 0,
+  "modelBytes": 0,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 100507,
+  "timeline": {
+    "readyAt": 1797485107343,
+    "triggerAt": 1797485110184,
+    "doneAt": 1797485120242
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 100507,
+      "wallMs": 5019,
+      "cpuMs": 95,
+      "pssAfterKb": 100507
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 100507,
+      "wallMs": 5014,
+      "cpuMs": 60,
+      "pssAfterKb": 100507
+    }
+  ],
+  "tgAvg": null,
+  "ppAvg": null,
+  "wallMsAvg": 5016.5,
+  "cpuPctOfCore": 1.5449018239808632,
+  "peakPssKb": 100507,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 11.7,
+    "sample_count": 17,
+    "cpu_pct_avg_of_core": 1.8103331120425157,
+    "rss_peak_kb": 177244,
+    "vmhwm_max_kb": 183664,
+    "samples": [
+      {
+        "utime": 413,
+        "stime": 37,
+        "rss_kb": 176672,
+        "hwm_kb": 183664,
+        "t": 1797485111.612331
+      },
+      {
+        "utime": 414,
+        "stime": 37,
+        "rss_kb": 176928,
+        "hwm_kb": 183664,
+        "t": 1797485112.261451
+      },
+      {
+        "utime": 415,
+        "stime": 37,
+        "rss_kb": 176932,
+        "hwm_kb": 183664,
+        "t": 1797485112.919169
+      },
+      {
+        "utime": 417,
+        "stime": 37,
+        "rss_kb": 176996,
+        "hwm_kb": 183664,
+        "t": 1797485113.640068
+      },
+      {
+        "utime": 419,
+        "stime": 37,
+        "rss_kb": 177028,
+        "hwm_kb": 183664,
+        "t": 1797485114.315896
+      },
+      {
+        "utime": 420,
+        "stime": 37,
+        "rss_kb": 177028,
+        "hwm_kb": 183664,
+        "t": 1797485114.973036
+      },
+      {
+        "utime": 420,
+        "stime": 37,
+        "rss_kb": 177032,
+        "hwm_kb": 183664,
+        "t": 1797485115.622823
+      },
+      {
+        "utime": 420,
+        "stime": 38,
+        "rss_kb": 177036,
+        "hwm_kb": 183664,
+        "t": 1797485116.284041
+      },
+      {
+        "utime": 422,
+        "stime": 39,
+        "rss_kb": 177092,
+        "hwm_kb": 183664,
+        "t": 1797485116.932369
+      },
+      {
+        "utime": 423,
+        "stime": 39,
+        "rss_kb": 177096,
+        "hwm_kb": 183664,
+        "t": 1797485117.58012
+      },
+      {
+        "utime": 423,
+        "stime": 39,
+        "rss_kb": 177076,
+        "hwm_kb": 183664,
+        "t": 1797485118.227929
+      },
+      {
+        "utime": 423,
+        "stime": 40,
+        "rss_kb": 177068,
+        "hwm_kb": 183664,
+        "t": 1797485118.85059
+      },
+      {
+        "utime": 424,
+        "stime": 40,
+        "rss_kb": 177068,
+        "hwm_kb": 183664,
+        "t": 1797485119.4915478
+      },
+      {
+        "utime": 424,
+        "stime": 41,
+        "rss_kb": 177072,
+        "hwm_kb": 183664,
+        "t": 1797485120.148314
+      },
+      {
+        "utime": 425,
+        "stime": 41,
+        "rss_kb": 177072,
+        "hwm_kb": 183664,
+        "t": 1797485120.798553
+      },
+      {
+        "utime": 425,
+        "stime": 41,
+        "rss_kb": 177076,
+        "hwm_kb": 183664,
+        "t": 1797485121.451521
+      },
+      {
+        "utime": 428,
+        "stime": 41,
+        "rss_kb": 177244,
+        "hwm_kb": 183664,
+        "t": 1797485122.107637
+      }
+    ]
+  }
+}

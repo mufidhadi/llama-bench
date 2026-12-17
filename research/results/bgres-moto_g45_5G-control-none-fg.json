@@ -1,0 +1,193 @@
+{
+  "app": "bg-research",
+  "run": "1797484834",
+  "src": "control",
+  "model": "none",
+  "cond": "fg",
+  "fgs": true,
+  "iters": 2,
+  "startedAt": 1797484836464,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 24,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "loadMs": 0,
+  "modelBytes": 0,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 24,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 102512,
+  "timeline": {
+    "readyAt": 1797484836545,
+    "triggerAt": 1797484837173,
+    "doneAt": 1797484847226
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 102512,
+      "wallMs": 5015,
+      "cpuMs": 785,
+      "pssAfterKb": 102512
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 102512,
+      "wallMs": 5011,
+      "cpuMs": 581,
+      "pssAfterKb": 102512
+    }
+  ],
+  "tgAvg": null,
+  "ppAvg": null,
+  "wallMsAvg": 5013,
+  "cpuPctOfCore": 13.62457610213445,
+  "peakPssKb": 102512,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 11.6,
+    "sample_count": 17,
+    "cpu_pct_avg_of_core": 14.286773137308762,
+    "rss_peak_kb": 180116,
+    "vmhwm_max_kb": 185316,
+    "samples": [
+      {
+        "utime": 332,
+        "stime": 38,
+        "rss_kb": 178516,
+        "hwm_kb": 185316,
+        "t": 1797484838.5578082
+      },
+      {
+        "utime": 341,
+        "stime": 40,
+        "rss_kb": 178516,
+        "hwm_kb": 185316,
+        "t": 1797484839.208454
+      },
+      {
+        "utime": 357,
+        "stime": 43,
+        "rss_kb": 179228,
+        "hwm_kb": 185316,
+        "t": 1797484839.856062
+      },
+      {
+        "utime": 365,
+        "stime": 45,
+        "rss_kb": 179232,
+        "hwm_kb": 185316,
+        "t": 1797484840.50389
+      },
+      {
+        "utime": 370,
+        "stime": 46,
+        "rss_kb": 179232,
+        "hwm_kb": 185316,
+        "t": 1797484841.160023
+      },
+      {
+        "utime": 377,
+        "stime": 48,
+        "rss_kb": 179480,
+        "hwm_kb": 185316,
+        "t": 1797484841.8172338
+      },
+      {
+        "utime": 384,
+        "stime": 48,
+        "rss_kb": 179428,
+        "hwm_kb": 185316,
+        "t": 1797484842.4553301
+      },
+      {
+        "utime": 390,
+        "stime": 51,
+        "rss_kb": 179536,
+        "hwm_kb": 185316,
+        "t": 1797484843.118907
+      },
+      {
+        "utime": 401,
+        "stime": 52,
+        "rss_kb": 179740,
+        "hwm_kb": 185316,
+        "t": 1797484843.785035
+      },
+      {
+        "utime": 407,
+        "stime": 53,
+        "rss_kb": 179752,
+        "hwm_kb": 185316,
+        "t": 1797484844.4304278
+      },
+      {
+        "utime": 413,
+        "stime": 54,
+        "rss_kb": 179756,
+        "hwm_kb": 185316,
+        "t": 1797484845.071587
+      },
+      {
+        "utime": 421,
+        "stime": 54,
+        "rss_kb": 179760,
+        "hwm_kb": 185316,
+        "t": 1797484845.72834
+      },
+      {
+        "utime": 427,
+        "stime": 55,
+        "rss_kb": 179756,
+        "hwm_kb": 185316,
+        "t": 1797484846.3828769
+      },
+      {
+        "utime": 433,
+        "stime": 56,
+        "rss_kb": 179760,
+        "hwm_kb": 185316,
+        "t": 1797484847.039487
+      },
+      {
+        "utime": 440,
+        "stime": 58,
+        "rss_kb": 179772,
+        "hwm_kb": 185316,
+        "t": 1797484847.695728
+      },
+      {
+        "utime": 446,
+        "stime": 59,
+        "rss_kb": 179772,
+        "hwm_kb": 185316,
+        "t": 1797484848.374249
+      },
+      {
+        "utime": 458,
+        "stime": 62,
+        "rss_kb": 180116,
+        "hwm_kb": 185316,
+        "t": 1797484849.05703
+      }
+    ]
+  }
+}

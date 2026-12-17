@@ -1,0 +1,159 @@
+{
+  "app": "bg-research",
+  "run": "1797484856",
+  "src": "llama",
+  "model": "qwen",
+  "cond": "fg",
+  "fgs": true,
+  "iters": 1,
+  "startedAt": 1797484858434,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 24,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "fgsStarted": true,
+  "llamaLoaded": true,
+  "loadMs": 2584,
+  "modelBytes": 563036064,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 1323184,
+  "timeline": {
+    "readyAt": 1797484861099,
+    "triggerAt": 1797484862044,
+    "doneAt": 1797484869932
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 1323184,
+      "wallMs": 7882,
+      "cpuMs": 32686,
+      "pssAfterKb": 1323184,
+      "promptN": 8,
+      "promptMs": 199.098,
+      "promptPerSec": 40.181217289977795,
+      "predN": 127,
+      "predMs": 7680.299,
+      "predPerSec": 16.535814556178085,
+      "textPreview": "\n\n<think>\n\n</think>\n\nPhotosynthesis is the fundamental biological process by which green plants, algae, and some bacteria convert light energy into chemical ene"
+    }
+  ],
+  "tgAvg": 16.535814556178085,
+  "ppAvg": 40.181217289977795,
+  "wallMsAvg": 7882,
+  "cpuPctOfCore": 414.69170261354986,
+  "peakPssKb": 1323184,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 9.5,
+    "sample_count": 12,
+    "cpu_pct_avg_of_core": 394.9092116338129,
+    "rss_peak_kb": 1394736,
+    "vmhwm_max_kb": 1400520,
+    "samples": [
+      {
+        "utime": 522,
+        "stime": 127,
+        "rss_kb": 1393048,
+        "hwm_kb": 1400520,
+        "t": 1797484863.4503648
+      },
+      {
+        "utime": 802,
+        "stime": 129,
+        "rss_kb": 1394736,
+        "hwm_kb": 1400520,
+        "t": 1797484864.175004
+      },
+      {
+        "utime": 1129,
+        "stime": 133,
+        "rss_kb": 1394736,
+        "hwm_kb": 1400520,
+        "t": 1797484865.01414
+      },
+      {
+        "utime": 1484,
+        "stime": 140,
+        "rss_kb": 1394560,
+        "hwm_kb": 1400520,
+        "t": 1797484865.890594
+      },
+      {
+        "utime": 1826,
+        "stime": 142,
+        "rss_kb": 1394536,
+        "hwm_kb": 1400520,
+        "t": 1797484866.650922
+      },
+      {
+        "utime": 2128,
+        "stime": 145,
+        "rss_kb": 1394536,
+        "hwm_kb": 1400520,
+        "t": 1797484867.385864
+      },
+      {
+        "utime": 2439,
+        "stime": 148,
+        "rss_kb": 1394236,
+        "hwm_kb": 1400520,
+        "t": 1797484868.142412
+      },
+      {
+        "utime": 2749,
+        "stime": 150,
+        "rss_kb": 1394220,
+        "hwm_kb": 1400520,
+        "t": 1797484868.881504
+      },
+      {
+        "utime": 3041,
+        "stime": 153,
+        "rss_kb": 1394244,
+        "hwm_kb": 1400520,
+        "t": 1797484869.598065
+      },
+      {
+        "utime": 3346,
+        "stime": 156,
+        "rss_kb": 1394232,
+        "hwm_kb": 1400520,
+        "t": 1797484870.334631
+      },
+      {
+        "utime": 3647,
+        "stime": 156,
+        "rss_kb": 1394236,
+        "hwm_kb": 1400520,
+        "t": 1797484871.0757499
+      },
+      {
+        "utime": 3768,
+        "stime": 160,
+        "rss_kb": 1394584,
+        "hwm_kb": 1400520,
+        "t": 1797484871.753539
+      }
+    ]
+  }
+}
