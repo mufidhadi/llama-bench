@@ -85,6 +85,21 @@ for the whole research (llama.rn + Cactus in the same RN app).
   writes the `.trigger` marker, samples CPU/RSS, waits for `.done`, pulls the result JSON into
   `research/results/`.
 
+## App: `apps/bg-research` (one RN app, built)
+
+- `android/app/src/main/cpp/cactus_jni.cpp` + `include/cactus.h` + `libs/arm64-v8a/libcactus.a` (Cactus 4.2.2, NDK r27, arm64-v8a)
+- `CactusNative.kt` (JNI decls), `CactusModule.kt` (`NativeModules.CactusNativeBridge`: loadModel/models/init/complete/describe/reset/setThreads/lastError)
+- `BgKeepAliveService.kt` (FGS `dataSync` + PARTIAL_WAKE_LOCK), `BgServiceModule.kt` (`NativeModules.BgService`)
+- `BenchIoModule.kt` (`NativeModules.BenchIo`: writeText/readText/exists/delete/waitForFile/fileSize/memInfo/cpuTimeMs/storageInfo/deviceInfo)
+- `BenchNativePackage.kt` registered in `MainApplication.kt`
+- `App.tsx` orchestrates via deeplink `bgresearch://run?src=llama|cactus|control&model=...&cond=fg|bg&fgs=1|0&run=<id>&iters=3`:
+  load model → write `.ready` → wait `.trigger` → N runs → write `.json` + `.done`
+- APK: 91 MB (`arm64-v8a` only; llama.rn variants kept: generic `rnllama`, `rnllama_v8` (Sony SD835), `rnllama_v8_2_dotprod_i8mm` (Moto SM6375); `rnllamaVariants` in gradle.properties)
+- `scripts/bg_setup.sh` (install + appops MANAGE_EXTERNAL_STORAGE + POST_NOTIFICATIONS + push needle3.cact/mirage.cact/mirage-overview.png)
+- `scripts/bg_bench.py` + `scripts/bg_matrix.sh` (host orchestration + /proc sampling), `scripts/bg_summarize.py`
+
 ## Results
 
-(filled after device run — see table in the final report)
+(blocked: both phones were disconnected during this session — `adb devices` empty, no USB device
+present. Reconnect the moto g45 5G and Sony 701SO, then run `bash scripts/bg_setup.sh` and
+`bash scripts/bg_matrix.sh <serial>` per device.)
