@@ -1,12 +1,12 @@
 {
   "app": "bg-research",
-  "run": "1797484924",
+  "run": "1797485259",
   "src": "cactus",
   "model": "mirage",
   "cond": "fg",
   "fgs": true,
-  "iters": 2,
-  "startedAt": 1797484925950,
+  "iters": 3,
+  "startedAt": 1797485261218,
   "device": {
     "model": "moto g45 5G",
     "manufacturer": "motorola",
@@ -26,7 +26,7 @@
   "fgsStarted": true,
   "cactusLoadRc": 0,
   "cactusModels": 4,
-  "loadMs": 229,
+  "loadMs": 161,
   "modelBytes": 21611043,
   "storageAfterLoad": {
     "apkBytes": 102147348,
@@ -36,84 +36,106 @@
     "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
-  "pssAfterLoadKb": 197435,
+  "pssAfterLoadKb": 195465,
   "timeline": {
-    "readyAt": 1797484926260,
-    "triggerAt": 1797484926787,
-    "doneAt": 1797484930008
+    "readyAt": 1797485261451,
+    "triggerAt": 1797485262279,
+    "doneAt": 1797485266556
   },
   "runs": [
     {
       "run": 0,
-      "pssBeforeKb": 197435,
-      "wallMs": 1848,
-      "cpuMs": 3584,
-      "pssAfterKb": 197435,
+      "pssBeforeKb": 195465,
+      "wallMs": 1472,
+      "cpuMs": 3194,
+      "pssAfterKb": 195465,
       "responsePreview": "{\"objects\":[{\"id\":1,\"name\":\"text\",\"bbox\":[40,13,168,38],\"score\":0.411,\"mask\":[51,17,45,24,46,34,51,38,160,37,163,34,165,24,160,19],\"position\":\"on screen\",\"description\":{\"color\":\"white\"}},{\"id\":1,\"name\":\"text\",\"bbox\":[38,67,299,150],\"score\":0.549,\"mask\":[51,67,47,72,45,120,47,139,51,143,145,144,160,135,176,144,207,144,215,153,223,154,254,153,257,149,262,137,277,144,285,144,294,139,297,130,297,91,29"
     },
     {
       "run": 1,
-      "pssBeforeKb": 197435,
-      "wallMs": 1357,
-      "cpuMs": 2782,
-      "pssAfterKb": 197435,
+      "pssBeforeKb": 195465,
+      "wallMs": 1403,
+      "cpuMs": 2940,
+      "pssAfterKb": 195465,
+      "responsePreview": "{\"objects\":[{\"id\":1,\"name\":\"text\",\"bbox\":[40,13,168,38],\"score\":0.411,\"mask\":[51,17,45,24,46,34,51,38,160,37,163,34,165,24,160,19],\"position\":\"on screen\",\"description\":{\"color\":\"white\"}},{\"id\":1,\"name\":\"text\",\"bbox\":[38,67,299,150],\"score\":0.549,\"mask\":[51,67,47,72,45,120,47,139,51,143,145,144,160,135,176,144,207,144,215,153,223,154,254,153,257,149,262,137,277,144,285,144,294,139,297,130,297,91,29"
+    },
+    {
+      "run": 2,
+      "pssBeforeKb": 195465,
+      "wallMs": 1375,
+      "cpuMs": 2869,
+      "pssAfterKb": 195465,
       "responsePreview": "{\"objects\":[{\"id\":1,\"name\":\"text\",\"bbox\":[40,13,168,38],\"score\":0.411,\"mask\":[51,17,45,24,46,34,51,38,160,37,163,34,165,24,160,19],\"position\":\"on screen\",\"description\":{\"color\":\"white\"}},{\"id\":1,\"name\":\"text\",\"bbox\":[38,67,299,150],\"score\":0.549,\"mask\":[51,67,47,72,45,120,47,139,51,143,145,144,160,135,176,144,207,144,215,153,223,154,254,153,257,149,262,137,277,144,285,144,294,139,297,130,297,91,29"
     }
   ],
   "tgAvg": null,
   "ppAvg": null,
-  "wallMsAvg": 1602.5,
-  "cpuPctOfCore": 198.62714508580345,
-  "peakPssKb": 197435,
+  "wallMsAvg": 1416.6666666666667,
+  "cpuPctOfCore": 211.83529411764707,
+  "peakPssKb": 195465,
   "host": {
     "serial": "ZP22223JL3",
-    "elapsed_s": 4.3,
-    "sample_count": 6,
-    "cpu_pct_avg_of_core": 199.26179725580752,
-    "rss_peak_kb": 328948,
-    "vmhwm_max_kb": 345256,
+    "elapsed_s": 5.8,
+    "sample_count": 8,
+    "cpu_pct_avg_of_core": 194.1023970435909,
+    "rss_peak_kb": 336928,
+    "vmhwm_max_kb": 353900,
     "samples": [
       {
-        "utime": 363,
-        "stime": 55,
-        "rss_kb": 279784,
-        "hwm_kb": 279784,
-        "t": 1797484928.18809
+        "utime": 385,
+        "stime": 42,
+        "rss_kb": 251028,
+        "hwm_kb": 268388,
+        "t": 1797485263.6647072
       },
       {
-        "utime": 444,
-        "stime": 84,
-        "rss_kb": 307212,
-        "hwm_kb": 307212,
-        "t": 1797484928.823659
+        "utime": 516,
+        "stime": 56,
+        "rss_kb": 305884,
+        "hwm_kb": 307228,
+        "t": 1797485264.3240461
       },
       {
-        "utime": 560,
-        "stime": 101,
-        "rss_kb": 311208,
-        "hwm_kb": 311208,
-        "t": 1797484929.461926
+        "utime": 634,
+        "stime": 87,
+        "rss_kb": 311764,
+        "hwm_kb": 312536,
+        "t": 1797485265.001961
       },
       {
-        "utime": 654,
+        "utime": 759,
+        "stime": 98,
+        "rss_kb": 336248,
+        "hwm_kb": 336248,
+        "t": 1797485265.667101
+      },
+      {
+        "utime": 880,
+        "stime": 120,
+        "rss_kb": 322672,
+        "hwm_kb": 336248,
+        "t": 1797485266.34404
+      },
+      {
+        "utime": 1003,
         "stime": 133,
-        "rss_kb": 328172,
-        "hwm_kb": 336116,
-        "t": 1797484930.0983539
+        "rss_kb": 336928,
+        "hwm_kb": 345028,
+        "t": 1797485267.02151
       },
       {
-        "utime": 778,
-        "stime": 142,
-        "rss_kb": 328420,
-        "hwm_kb": 336116,
-        "t": 1797484930.7375062
+        "utime": 1127,
+        "stime": 153,
+        "rss_kb": 331576,
+        "hwm_kb": 345028,
+        "t": 1797485267.691893
       },
       {
-        "utime": 883,
-        "stime": 169,
-        "rss_kb": 328948,
-        "hwm_kb": 345256,
-        "t": 1797484931.369834
+        "utime": 1174,
+        "stime": 165,
+        "rss_kb": 329568,
+        "hwm_kb": 353900,
+        "t": 1797485268.3632581
       }
     ]
   }

@@ -1,0 +1,130 @@
+{
+  "app": "bg-research",
+  "run": "1797485372",
+  "src": "llama",
+  "model": "lfm",
+  "cond": "bg",
+  "fgs": false,
+  "iters": 1,
+  "startedAt": 1797485373940,
+  "device": {
+    "model": "moto g45 5G",
+    "manufacturer": "motorola",
+    "sdkInt": 35,
+    "release": "15",
+    "cores": 8,
+    "soc": "SM6375"
+  },
+  "storage": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "llamaLoaded": true,
+  "loadMs": 534,
+  "modelBytes": 219311264,
+  "storageAfterLoad": {
+    "apkBytes": 102147348,
+    "nativeLibDirBytes": 0,
+    "filesDirBytes": 24,
+    "cacheDirBytes": 0,
+    "dataDirBytes": 10076448,
+    "packageName": "com.llamabench.bgresearch"
+  },
+  "pssAfterLoadKb": 531321,
+  "timeline": {
+    "readyAt": 1797485374525,
+    "triggerAt": 1797485377487,
+    "doneAt": 1797485381819
+  },
+  "runs": [
+    {
+      "run": 0,
+      "pssBeforeKb": 531321,
+      "wallMs": 4315,
+      "cpuMs": 16801,
+      "pssAfterKb": 531321,
+      "promptN": 7,
+      "promptMs": 157.273,
+      "promptPerSec": 44.508593337699416,
+      "predN": 84,
+      "predMs": 4051.9869999999996,
+      "predPerSec": 20.73056996480986,
+      "textPreview": " Photosynthesis is the process by which plants convert light energy into chemical energy stored in glucose, a sugar molecule, which is then used by the plant fo"
+    }
+  ],
+  "tgAvg": 20.73056996480986,
+  "ppAvg": 44.508593337699416,
+  "wallMsAvg": 4315,
+  "cpuPctOfCore": 389.36268829663965,
+  "peakPssKb": 531321,
+  "host": {
+    "serial": "ZP22223JL3",
+    "elapsed_s": 5.6,
+    "sample_count": 8,
+    "cpu_pct_avg_of_core": 382.2863762834708,
+    "rss_peak_kb": 607468,
+    "vmhwm_max_kb": 611472,
+    "samples": [
+      {
+        "utime": 423,
+        "stime": 59,
+        "rss_kb": 605708,
+        "hwm_kb": 611472,
+        "t": 1797485378.887553
+      },
+      {
+        "utime": 683,
+        "stime": 59,
+        "rss_kb": 607124,
+        "hwm_kb": 611472,
+        "t": 1797485379.5643468
+      },
+      {
+        "utime": 927,
+        "stime": 59,
+        "rss_kb": 607468,
+        "hwm_kb": 611472,
+        "t": 1797485380.193506
+      },
+      {
+        "utime": 1169,
+        "stime": 59,
+        "rss_kb": 607312,
+        "hwm_kb": 611472,
+        "t": 1797485380.814902
+      },
+      {
+        "utime": 1411,
+        "stime": 60,
+        "rss_kb": 607320,
+        "hwm_kb": 611472,
+        "t": 1797485381.429707
+      },
+      {
+        "utime": 1656,
+        "stime": 60,
+        "rss_kb": 607336,
+        "hwm_kb": 611472,
+        "t": 1797485382.065396
+      },
+      {
+        "utime": 1906,
+        "stime": 60,
+        "rss_kb": 607332,
+        "hwm_kb": 611472,
+        "t": 1797485382.6973178
+      },
+      {
+        "utime": 2121,
+        "stime": 61,
+        "rss_kb": 602864,
+        "hwm_kb": 611472,
+        "t": 1797485383.334481
+      }
+    ]
+  }
+}

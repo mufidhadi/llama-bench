@@ -1,12 +1,12 @@
 {
   "app": "bg-research",
-  "run": "1797485128",
+  "run": "1797485334",
   "src": "cactus",
   "model": "needle",
   "cond": "bg",
   "fgs": true,
-  "iters": 1,
-  "startedAt": 1797485130600,
+  "iters": 3,
+  "startedAt": 1797485335624,
   "device": {
     "model": "moto g45 5G",
     "manufacturer": "motorola",
@@ -27,7 +27,7 @@
   "cactusLoadRc": 0,
   "cactusModels": 1,
   "cactusInitRc": 61,
-  "loadMs": 288,
+  "loadMs": 266,
   "modelBytes": 35335380,
   "storageAfterLoad": {
     "apkBytes": 102147348,
@@ -37,53 +37,93 @@
     "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
-  "pssAfterLoadKb": 218402,
+  "pssAfterLoadKb": 213501,
   "timeline": {
-    "readyAt": 1797485130958,
-    "triggerAt": 1797485134018,
-    "doneAt": 1797485134644
+    "readyAt": 1797485335964,
+    "triggerAt": 1797485338533,
+    "doneAt": 1797485340456
   },
   "runs": [
     {
       "run": 0,
-      "pssBeforeKb": 218402,
-      "wallMs": 619,
-      "cpuMs": 1198,
-      "pssAfterKb": 218402,
-      "decodeTps": 101.6,
-      "prefillTps": 164,
+      "pssBeforeKb": 213501,
+      "wallMs": 636,
+      "cpuMs": 1253,
+      "pssAfterKb": 213501,
+      "decodeTps": 100,
+      "prefillTps": 149.5,
+      "type": "call",
+      "success": true,
+      "confidence": 0.4655,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
+    },
+    {
+      "run": 1,
+      "pssBeforeKb": 213501,
+      "wallMs": 628,
+      "cpuMs": 1245,
+      "pssAfterKb": 213501,
+      "decodeTps": 101.2,
+      "prefillTps": 150.6,
+      "type": "call",
+      "success": true,
+      "confidence": 0.4655,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
+    },
+    {
+      "run": 2,
+      "pssBeforeKb": 213501,
+      "wallMs": 635,
+      "cpuMs": 1249,
+      "pssAfterKb": 213501,
+      "decodeTps": 100.4,
+      "prefillTps": 147.1,
       "type": "call",
       "success": true,
       "confidence": 0.4655,
       "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
     }
   ],
-  "tgAvg": 101.6,
-  "ppAvg": 164,
-  "wallMsAvg": 619,
-  "cpuPctOfCore": 193.53796445880454,
-  "peakPssKb": 218402,
+  "tgAvg": 100.53333333333335,
+  "ppAvg": 149.0666666666667,
+  "wallMsAvg": 633,
+  "cpuPctOfCore": 197.31437598736176,
+  "peakPssKb": 213501,
   "host": {
     "serial": "ZP22223JL3",
-    "elapsed_s": 1.7,
-    "sample_count": 2,
-    "cpu_pct_avg_of_core": 192.72592394093294,
-    "rss_peak_kb": 269228,
-    "vmhwm_max_kb": 292348,
+    "elapsed_s": 3.0,
+    "sample_count": 4,
+    "cpu_pct_avg_of_core": 197.10095268756513,
+    "rss_peak_kb": 267156,
+    "vmhwm_max_kb": 288444,
     "samples": [
       {
-        "utime": 401,
-        "stime": 52,
-        "rss_kb": 259828,
-        "hwm_kb": 292348,
-        "t": 1797485135.3692539
+        "utime": 395,
+        "stime": 59,
+        "rss_kb": 257984,
+        "hwm_kb": 288444,
+        "t": 1797485339.90858
       },
       {
-        "utime": 473,
-        "stime": 99,
-        "rss_kb": 269228,
-        "hwm_kb": 292348,
-        "t": 1797485135.986711
+        "utime": 471,
+        "stime": 107,
+        "rss_kb": 266780,
+        "hwm_kb": 288444,
+        "t": 1797485340.535681
+      },
+      {
+        "utime": 545,
+        "stime": 154,
+        "rss_kb": 267040,
+        "hwm_kb": 288444,
+        "t": 1797485341.153097
+      },
+      {
+        "utime": 619,
+        "stime": 204,
+        "rss_kb": 267156,
+        "hwm_kb": 288444,
+        "t": 1797485341.7807171
       }
     ]
   }

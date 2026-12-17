@@ -62,6 +62,7 @@ def main():
     ap.add_argument("--warmup", default="2", help="seconds to wait before sampling after trigger")
     ap.add_argument("--timeout", default="600", help="max seconds to wait for .done")
     ap.add_argument("--suffix", default="", help="suffix for output filename (e.g. nofgs)")
+    ap.add_argument("--pre-delay", type=float, default=2.0, help="seconds between HOME and trigger")
     args = ap.parse_args()
 
     serial = args.serial
@@ -102,7 +103,7 @@ def main():
 
     if args.cond == "bg":
         shell(serial, "input keyevent KEYCODE_HOME")
-        time.sleep(2)
+        time.sleep(args.pre_delay)
         # confirm app is not the top resumed activity
         top = shell(serial, "dumpsys activity activities | grep -m1 'topResumedActivity' || true")
         print("top after HOME:", top[:120])

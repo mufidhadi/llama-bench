@@ -1,12 +1,12 @@
 {
   "app": "bg-research",
-  "run": "1797484834",
+  "run": "1797485156",
   "src": "control",
   "model": "none",
   "cond": "fg",
   "fgs": true,
-  "iters": 2,
-  "startedAt": 1797484836464,
+  "iters": 3,
+  "startedAt": 1797485158292,
   "device": {
     "model": "moto g45 5G",
     "manufacturer": "motorola",
@@ -20,7 +20,7 @@
     "nativeLibDirBytes": 0,
     "filesDirBytes": 24,
     "cacheDirBytes": 0,
-    "dataDirBytes": 24,
+    "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
   "fgsStarted": true,
@@ -31,162 +31,225 @@
     "nativeLibDirBytes": 0,
     "filesDirBytes": 24,
     "cacheDirBytes": 0,
-    "dataDirBytes": 24,
+    "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
-  "pssAfterLoadKb": 102512,
+  "pssAfterLoadKb": 102761,
   "timeline": {
-    "readyAt": 1797484836545,
-    "triggerAt": 1797484837173,
-    "doneAt": 1797484847226
+    "readyAt": 1797485158376,
+    "triggerAt": 1797485158800,
+    "doneAt": 1797485174066
   },
   "runs": [
     {
       "run": 0,
-      "pssBeforeKb": 102512,
-      "wallMs": 5015,
-      "cpuMs": 785,
-      "pssAfterKb": 102512
+      "pssBeforeKb": 102761,
+      "wallMs": 5105,
+      "cpuMs": 986,
+      "pssAfterKb": 102761
     },
     {
       "run": 1,
-      "pssBeforeKb": 102512,
-      "wallMs": 5011,
-      "cpuMs": 581,
-      "pssAfterKb": 102512
+      "pssBeforeKb": 102761,
+      "wallMs": 5103,
+      "cpuMs": 621,
+      "pssAfterKb": 102761
+    },
+    {
+      "run": 2,
+      "pssBeforeKb": 102761,
+      "wallMs": 5004,
+      "cpuMs": 658,
+      "pssAfterKb": 102761
     }
   ],
   "tgAvg": null,
   "ppAvg": null,
-  "wallMsAvg": 5013,
-  "cpuPctOfCore": 13.62457610213445,
-  "peakPssKb": 102512,
+  "wallMsAvg": 5070.666666666667,
+  "cpuPctOfCore": 14.889560872995004,
+  "peakPssKb": 102761,
   "host": {
     "serial": "ZP22223JL3",
-    "elapsed_s": 11.6,
-    "sample_count": 17,
-    "cpu_pct_avg_of_core": 14.286773137308762,
-    "rss_peak_kb": 180116,
-    "vmhwm_max_kb": 185316,
+    "elapsed_s": 16.8,
+    "sample_count": 25,
+    "cpu_pct_avg_of_core": 15.216112622578033,
+    "rss_peak_kb": 181992,
+    "vmhwm_max_kb": 183228,
     "samples": [
       {
-        "utime": 332,
-        "stime": 38,
-        "rss_kb": 178516,
-        "hwm_kb": 185316,
-        "t": 1797484838.5578082
+        "utime": 347,
+        "stime": 44,
+        "rss_kb": 181992,
+        "hwm_kb": 181992,
+        "t": 1797485160.195177
       },
       {
-        "utime": 341,
-        "stime": 40,
-        "rss_kb": 178516,
-        "hwm_kb": 185316,
-        "t": 1797484839.208454
+        "utime": 368,
+        "stime": 47,
+        "rss_kb": 176380,
+        "hwm_kb": 183228,
+        "t": 1797485160.843265
       },
       {
-        "utime": 357,
-        "stime": 43,
-        "rss_kb": 179228,
-        "hwm_kb": 185316,
-        "t": 1797484839.856062
-      },
-      {
-        "utime": 365,
-        "stime": 45,
-        "rss_kb": 179232,
-        "hwm_kb": 185316,
-        "t": 1797484840.50389
-      },
-      {
-        "utime": 370,
-        "stime": 46,
-        "rss_kb": 179232,
-        "hwm_kb": 185316,
-        "t": 1797484841.160023
-      },
-      {
-        "utime": 377,
-        "stime": 48,
-        "rss_kb": 179480,
-        "hwm_kb": 185316,
-        "t": 1797484841.8172338
-      },
-      {
-        "utime": 384,
-        "stime": 48,
-        "rss_kb": 179428,
-        "hwm_kb": 185316,
-        "t": 1797484842.4553301
-      },
-      {
-        "utime": 390,
-        "stime": 51,
-        "rss_kb": 179536,
-        "hwm_kb": 185316,
-        "t": 1797484843.118907
-      },
-      {
-        "utime": 401,
-        "stime": 52,
-        "rss_kb": 179740,
-        "hwm_kb": 185316,
-        "t": 1797484843.785035
-      },
-      {
-        "utime": 407,
+        "utime": 380,
         "stime": 53,
-        "rss_kb": 179752,
-        "hwm_kb": 185316,
-        "t": 1797484844.4304278
+        "rss_kb": 177148,
+        "hwm_kb": 183228,
+        "t": 1797485161.478069
       },
       {
-        "utime": 413,
-        "stime": 54,
-        "rss_kb": 179756,
-        "hwm_kb": 185316,
-        "t": 1797484845.071587
-      },
-      {
-        "utime": 421,
-        "stime": 54,
-        "rss_kb": 179760,
-        "hwm_kb": 185316,
-        "t": 1797484845.72834
-      },
-      {
-        "utime": 427,
+        "utime": 389,
         "stime": 55,
-        "rss_kb": 179756,
-        "hwm_kb": 185316,
-        "t": 1797484846.3828769
+        "rss_kb": 177136,
+        "hwm_kb": 183228,
+        "t": 1797485162.139233
       },
       {
-        "utime": 433,
+        "utime": 396,
         "stime": 56,
-        "rss_kb": 179760,
-        "hwm_kb": 185316,
-        "t": 1797484847.039487
+        "rss_kb": 177140,
+        "hwm_kb": 183228,
+        "t": 1797485162.792507
       },
       {
-        "utime": 440,
+        "utime": 403,
         "stime": 58,
-        "rss_kb": 179772,
-        "hwm_kb": 185316,
-        "t": 1797484847.695728
+        "rss_kb": 177408,
+        "hwm_kb": 183228,
+        "t": 1797485163.442104
       },
       {
-        "utime": 446,
+        "utime": 410,
         "stime": 59,
-        "rss_kb": 179772,
-        "hwm_kb": 185316,
-        "t": 1797484848.374249
+        "rss_kb": 177376,
+        "hwm_kb": 183228,
+        "t": 1797485164.1134138
       },
       {
-        "utime": 458,
-        "stime": 62,
-        "rss_kb": 180116,
-        "hwm_kb": 185316,
-        "t": 1797484849.05703
+        "utime": 416,
+        "stime": 60,
+        "rss_kb": 177384,
+        "hwm_kb": 183228,
+        "t": 1797485164.768117
+      },
+      {
+        "utime": 428,
+        "stime": 63,
+        "rss_kb": 177688,
+        "hwm_kb": 183228,
+        "t": 1797485165.420253
+      },
+      {
+        "utime": 434,
+        "stime": 64,
+        "rss_kb": 177696,
+        "hwm_kb": 183228,
+        "t": 1797485166.0908859
+      },
+      {
+        "utime": 441,
+        "stime": 65,
+        "rss_kb": 177696,
+        "hwm_kb": 183228,
+        "t": 1797485166.737204
+      },
+      {
+        "utime": 448,
+        "stime": 66,
+        "rss_kb": 177720,
+        "hwm_kb": 183228,
+        "t": 1797485167.38724
+      },
+      {
+        "utime": 454,
+        "stime": 67,
+        "rss_kb": 177704,
+        "hwm_kb": 183228,
+        "t": 1797485168.041159
+      },
+      {
+        "utime": 461,
+        "stime": 68,
+        "rss_kb": 177708,
+        "hwm_kb": 183228,
+        "t": 1797485168.681212
+      },
+      {
+        "utime": 467,
+        "stime": 71,
+        "rss_kb": 177704,
+        "hwm_kb": 183228,
+        "t": 1797485169.33695
+      },
+      {
+        "utime": 474,
+        "stime": 71,
+        "rss_kb": 177712,
+        "hwm_kb": 183228,
+        "t": 1797485170.000302
+      },
+      {
+        "utime": 484,
+        "stime": 72,
+        "rss_kb": 177880,
+        "hwm_kb": 183228,
+        "t": 1797485170.657247
+      },
+      {
+        "utime": 492,
+        "stime": 74,
+        "rss_kb": 177908,
+        "hwm_kb": 183228,
+        "t": 1797485171.3063512
+      },
+      {
+        "utime": 498,
+        "stime": 76,
+        "rss_kb": 177912,
+        "hwm_kb": 183228,
+        "t": 1797485171.9698088
+      },
+      {
+        "utime": 503,
+        "stime": 77,
+        "rss_kb": 177900,
+        "hwm_kb": 183228,
+        "t": 1797485172.612458
+      },
+      {
+        "utime": 511,
+        "stime": 80,
+        "rss_kb": 177968,
+        "hwm_kb": 183228,
+        "t": 1797485173.2669928
+      },
+      {
+        "utime": 517,
+        "stime": 82,
+        "rss_kb": 177980,
+        "hwm_kb": 183228,
+        "t": 1797485173.926773
+      },
+      {
+        "utime": 524,
+        "stime": 83,
+        "rss_kb": 177988,
+        "hwm_kb": 183228,
+        "t": 1797485174.5868
+      },
+      {
+        "utime": 531,
+        "stime": 85,
+        "rss_kb": 177992,
+        "hwm_kb": 183228,
+        "t": 1797485175.24
+      },
+      {
+        "utime": 543,
+        "stime": 87,
+        "rss_kb": 178324,
+        "hwm_kb": 183228,
+        "t": 1797485175.9022112
       }
     ]
   }

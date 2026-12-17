@@ -1,12 +1,12 @@
 {
   "app": "bg-research",
-  "run": "1797484914",
+  "run": "1797485251",
   "src": "cactus",
   "model": "needle",
   "cond": "fg",
   "fgs": true,
-  "iters": 2,
-  "startedAt": 1797484915510,
+  "iters": 3,
+  "startedAt": 1797485252744,
   "device": {
     "model": "moto g45 5G",
     "manufacturer": "motorola",
@@ -27,7 +27,7 @@
   "cactusLoadRc": 0,
   "cactusModels": 1,
   "cactusInitRc": 61,
-  "loadMs": 351,
+  "loadMs": 281,
   "modelBytes": 35335380,
   "storageAfterLoad": {
     "apkBytes": 102147348,
@@ -37,21 +37,21 @@
     "dataDirBytes": 10076448,
     "packageName": "com.llamabench.bgresearch"
   },
-  "pssAfterLoadKb": 218610,
+  "pssAfterLoadKb": 215416,
   "timeline": {
-    "readyAt": 1797484915927,
-    "triggerAt": 1797484916755,
-    "doneAt": 1797484917233
+    "readyAt": 1797485253090,
+    "triggerAt": 1797485253419,
+    "doneAt": 1797485254213
   },
   "runs": [
     {
       "run": 0,
-      "pssBeforeKb": 218610,
-      "wallMs": 227,
-      "cpuMs": 445,
-      "pssAfterKb": 218610,
-      "decodeTps": 268.7,
-      "prefillTps": 551.7,
+      "pssBeforeKb": 215416,
+      "wallMs": 347,
+      "cpuMs": 880,
+      "pssAfterKb": 215416,
+      "decodeTps": 236.8,
+      "prefillTps": 142,
       "type": "call",
       "success": true,
       "confidence": 0.4655,
@@ -59,44 +59,64 @@
     },
     {
       "run": 1,
-      "pssBeforeKb": 218610,
-      "wallMs": 235,
-      "cpuMs": 596,
-      "pssAfterKb": 218610,
-      "decodeTps": 258.8,
-      "prefillTps": 503.5,
+      "pssBeforeKb": 215416,
+      "wallMs": 207,
+      "cpuMs": 490,
+      "pssAfterKb": 215416,
+      "decodeTps": 288.1,
+      "prefillTps": 661.1,
+      "type": "call",
+      "success": true,
+      "confidence": 0.4655,
+      "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
+    },
+    {
+      "run": 2,
+      "pssBeforeKb": 215416,
+      "wallMs": 216,
+      "cpuMs": 450,
+      "pssAfterKb": 215416,
+      "decodeTps": 285.1,
+      "prefillTps": 527.9,
       "type": "call",
       "success": true,
       "confidence": 0.4655,
       "responsePreview": "{\"type\":\"call\",\"success\":true,\"error\":null,\"error_code\":null,\"reason\":null,\"function_calls\":[{\"name\":\"answer\",\"arguments\":{\"text\":\"photosynthesis in one paragraph\"}}],\"suppressed_calls\":[],\"reasoning\":\"'Explain photosynthesis in one paragraph' -> text 'photosynthesis in one paragraph'.\",\"confidence\""
     }
   ],
-  "tgAvg": 263.75,
-  "ppAvg": 527.6,
-  "wallMsAvg": 231,
-  "cpuPctOfCore": 225.32467532467533,
-  "peakPssKb": 218610,
+  "tgAvg": 270.00000000000006,
+  "ppAvg": 443.6666666666667,
+  "wallMsAvg": 256.6666666666667,
+  "cpuPctOfCore": 236.36363636363637,
+  "peakPssKb": 215416,
   "host": {
     "serial": "ZP22223JL3",
-    "elapsed_s": 1.8,
-    "sample_count": 2,
-    "cpu_pct_avg_of_core": 177.31172054200323,
-    "rss_peak_kb": 268764,
-    "vmhwm_max_kb": 289644,
+    "elapsed_s": 2.5,
+    "sample_count": 3,
+    "cpu_pct_avg_of_core": 146.21944395479528,
+    "rss_peak_kb": 268980,
+    "vmhwm_max_kb": 289784,
     "samples": [
       {
-        "utime": 379,
-        "stime": 55,
-        "rss_kb": 258856,
-        "hwm_kb": 289644,
-        "t": 1797484918.131807
+        "utime": 366,
+        "stime": 56,
+        "rss_kb": 264268,
+        "hwm_kb": 289784,
+        "t": 1797485254.831006
       },
       {
-        "utime": 458,
-        "stime": 88,
-        "rss_kb": 268764,
-        "hwm_kb": 289644,
-        "t": 1797484918.763463
+        "utime": 488,
+        "stime": 90,
+        "rss_kb": 268488,
+        "hwm_kb": 289784,
+        "t": 1797485255.493781
+      },
+      {
+        "utime": 518,
+        "stime": 99,
+        "rss_kb": 268980,
+        "hwm_kb": 289784,
+        "t": 1797485256.164618
       }
     ]
   }
