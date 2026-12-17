@@ -48,6 +48,28 @@ Total storage = APK 102.1 + data 10.1 + model file.
 
 * Mirage returns no decode_tps; metric is wall latency per image.
 
+
+### Sony 701SO — detail usage resource (RAM/CPU/storage)
+
+| Config | Cond | PSS after load (MB) | PSS peak (MB) | Host VmRSS peak / VmHWM (MB) | CPU avg (% 1 core) | host CPU % | CPU time / wall (3 run) ms | Model / APK / data / total (MB) |
+|---|---|---|---|---|---|---|---|---|
+| control | fg | 69.7 | 71.7 | 104.9 / 105.9 | 19.3 | 20.6 | 2943 / 15269 | 0 / 102.1 / 10.1 / 112.2 |
+| control | bg | 73.4 | 73.4 | 107.6 / 110.8 | 2.0 | 2.9 | 305 / 15244 | 0 / 102.1 / 10.1 / 112.2 |
+| llama.rn + Qwen3.5 0.8B | fg | 1249.9 | 1256.1 | 1294.3 / 1294.5 | 402.8 | 391.5 | 159330 / 39551 | 563.0 / 102.1 / 10.1 / 675.2 |
+| llama.rn + Qwen3.5 0.8B | bg | 1243.9 | 1243.9 | 1213.8 / 1273.4 | 395.0 | 384.6 | 167010 / 42277 | 563.0 / 102.1 / 10.1 / 675.2 |
+| llama.rn + LFM2.5-VL 450M | fg | 478.4 | 482.6 | 521.4 / 521.9 | 403.8 | 376.0 | 49939 / 12368 | 219.3 / 102.1 / 10.1 / 331.5 |
+| llama.rn + LFM2.5-VL 450M | bg | 487.4 | 489.8 | 521.1 / 521.1 | 392.7 | 376.1 | 51992 / 13241 | 219.3 / 102.1 / 10.1 / 331.5 |
+| llama.rn + LFM2.5 (no-FGS bg) | bg | 477.8 | 479.8 | 520.9 / 523.3 | 381.4 | 344.7 | 20579 / 5395 | 219.3 / 102.1 / 10.1 / 331.5 |
+| Cactus Needle 3 | fg | 172.7 | 172.7 | 212.0 / 212.3 | 408.7 | 294.2 | 8714 / 2132 | 35.3 / 102.1 / 10.1 / 147.5 |
+| Cactus Needle 3 | bg | 174.3 | 174.3 | 212.2 / 212.3 | 394.8 | 331.4 | 10198 / 2583 | 35.3 / 102.1 / 10.1 / 147.5 |
+| Cactus Mirage | fg | 150.1 | 243.4 | 284.2 / 286.1 | 388.5 | 376.9 | 60851 / 15662 | 21.6 / 102.1 / 10.1 / 133.8 |
+| Cactus Mirage | bg | 148.3 | 242.7 | 280.1 / 285.4 | 387.2 | 370.6 | 61827 / 15966 | 21.6 / 102.1 / 10.1 / 133.8 |
+
+Storage breakdown (via `BenchIoModule.storageInfo`): APK 102,147,348 B (102.1 MB), app data dir 10,076,448 B
+(10.1 MB; filesDir 24 B, cacheDir 0 B); model file per config (`needle3.cact` 35,335,380 B; `mirage.cact`
+21,611,043 B; LFM GGUF 219,311,264 B; Qwen GGUF 563,036,064 B). Mirage PSS grows from ~150 MB after load
+to ~243 MB during runs (working buffers for image describe).
+
 ## Cross-device findings
 
 - **llama.rn runs in background** on both phones with foreground service (dataSync) + wake lock.
