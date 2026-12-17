@@ -7,6 +7,8 @@ import com.facebook.react.bridge.ReactContextBaseJavaModule
 import com.facebook.react.bridge.ReactMethod
 import java.io.File
 import java.util.concurrent.Executors
+import kotlin.math.max
+import kotlin.math.roundToInt
 
 /**
  * React Native bridge to the Cactus 4.x runtime (libcactus.a 4.2.2, arm64-v8a).
@@ -65,7 +67,7 @@ class CactusModule(rc: ReactApplicationContext) : ReactContextBaseJavaModule(rc)
         if (maxSide > 0 && max(w, h) > maxSide) {
             val scale = maxSide.toFloat() / max(w, h)
             bmp = android.graphics.Bitmap.createScaledBitmap(
-                bmp, Math.round(w * scale).coerceAtLeast(1), Math.round(h * scale).coerceAtLeast(1), true
+                bmp, (w * scale).roundToInt().coerceAtLeast(1), (h * scale).roundToInt().coerceAtLeast(1), true
             )
         }
         val bw = bmp.width

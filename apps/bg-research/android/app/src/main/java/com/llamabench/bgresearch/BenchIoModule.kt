@@ -23,8 +23,15 @@ class BenchIoModule(rc: ReactApplicationContext) : ReactContextBaseJavaModule(rc
     private fun run(promise: Promise, block: () -> Any?) {
         exec.execute {
             try {
-                val v = block()
-                if (v == null) promise.resolve(null) else promise.resolve(v)
+                when (val v = block()) {
+                    null -> promise.resolve(null)
+                    is String -> promise.resolve(v)
+                    is Boolean -> promise.resolve(v)
+                    is Int -> promise.resolve(v)
+                    is Double -> promise.resolve(v)
+                    is Long -> promise.resolve(v.toDouble())
+                    else -> promise.resolve(v.toString())
+                }
             } catch (t: Throwable) {
                 promise.reject("BENCHIO_ERROR", t.message ?: t.toString())
             }
@@ -121,7 +128,7 @@ class BenchIoModule(rc: ReactApplicationContext) : ReactContextBaseJavaModule(rc
         o.put("nativeLibDirBytes", dirBytes(File(ai.nativeLibraryDir)))
         o.put("filesDirBytes", dirBytes(ctx.filesDir))
         o.put("cacheDirBytes", dirBytes(ctx.cacheDir))
-        o.put("dataDirBytes", dirBytes(File(ctx.dataDir)))
+        o.put("dataDirBytes", dirBytes(ctx.dataDir))
         o.put("packageName", ctx.packageName)
         o.toString()
     }
